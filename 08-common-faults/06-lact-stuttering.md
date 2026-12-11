@@ -37,7 +37,6 @@ Your GPU may not be using the correct power profiles, causing it to remain in a 
 Open a terminal and run:
 
 ```bash
-pikman update && pikman install lact
 ```
 
 ### Step 2: Launch LACT
@@ -45,7 +44,6 @@ pikman update && pikman install lact
 You can start LACT from your app launcher, or run it via terminal:
 
 ```bash
-lact
 ```
 
 **Official Package Info:** [LACT on GitHub](https://github.com/ilyazoliatov/lact)
@@ -78,7 +76,6 @@ lact
 As a precaution, reboot your system after making these changes:
 
 ```bash
-sudo reboot
 ```
 
 > 💡 **Tip:** After rebooting, verify that the settings persist by checking them again in LACT before launching games.

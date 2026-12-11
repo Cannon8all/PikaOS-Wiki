@@ -138,7 +138,6 @@ If neither option works, you can still reach your installed system by chrooting 
 2. Log in and proceed with commands below:
 
 ```bash
-pikman i pika-nvidia-driver kernel-pika-kernel
 ```
 
 After logging back in, you can remove the faulty or unsupported kernel using the PikaOS Kernel Manager if needed.
@@ -152,7 +151,6 @@ After logging back in, you can remove the faulty or unsupported kernel using the
 Reconfigure it from a TTY:
 
 ```
-sudo dpkg-reconfigure otter-greeter
 ```
 
 Replace `otter-greeter` with the package name of whichever greeter/display manager you have installed and want to use.
@@ -164,9 +162,6 @@ Replace `otter-greeter` with the package name of whichever greeter/display manag
 **To reconfigure your keyboard layout system-wide:**
 
 ```
-sudo dpkg-reconfigure kbd-data
-sudo dpkg --configure -a
-pikman upgrade
 ```
 
 > ⚠️ **Note:** If you can't type at all (not even at login manager or in TTY), use [Troubleshooting Black Screen Boot](#troubleshooting-black-screen-boot) to get into a terminal first, then run the commands above.
@@ -184,7 +179,6 @@ Press **Ctrl+Alt+F1** to switch to a TTY.
 ### Step 2: Edit `Otter-Greeter` Configuration
 
 ```
-sudo nano /etc/otter-shell/otter-greeter/otter-greeter-hyprland.lua
 ```
 
 ### Step 3: Add or Edit Keyboard Layout Line
@@ -192,7 +186,6 @@ sudo nano /etc/otter-shell/otter-greeter/otter-greeter-hyprland.lua
 Add (or edit) this line in the otter-greeter Hyprland config:
 
 ```
-kb_layout = "gb",
 ```
 
 Replace gb with your required keyboard layout code (e.g., us, de, fr).
@@ -231,7 +224,6 @@ If that fails, follow [Troubleshooting Black Screen Boot](#troubleshooting-black
 BIOS updates can sometimes clear the NVRAM entries, which removes rEFInd from the boot menu. To reinstall it, run:
 
 ```bash
-sudo refind-install
 ```
 
 > ℹ️ **Note:** If you can't boot into your installed system, chroot from a live ISO first: [Chrooting from a Live ISO](../07-guides/06-chrooting-from-a-live-iso.md)
@@ -245,13 +237,11 @@ If `supergfxctl` was set to a mode your GPU does not support, the graphics stack
 ### Option 1: From a TTY
 
 ```bash
-supergfxctl --mode Hybrid
 ```
 
 ### Option 2: Edit the config directly
 
 ```bash
-sudo nano /etc/supergfxd.conf
 ```
 
 Set the mode to `Hybrid`, then save with **Ctrl+O** and exit with **Ctrl+X**.

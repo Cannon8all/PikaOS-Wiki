@@ -22,7 +22,6 @@
 - [Troubleshooting](#troubleshooting)
   - [Chroot Fails with "Permission Denied"?](#chroot-fails-with-permission-denied)
   - [DNS Resolution Fails Inside Chroot?](#dns-resolution-fails-inside-chroot)
-  - [Bootloader Issues After Recovery?](#bootloader-issues-after-recovery)
 - [Related Guides](#related-guides)
 
 ---
@@ -45,7 +44,6 @@ Before beginning, ensure you have:
 **First, determine if your system uses LUKS encryption:**
 
 ```bash
-sudo lsblk -f
 ```
 
 Look for filesystem types:
@@ -63,7 +61,6 @@ Look for filesystem types:
 **Open a terminal in the live ISO environment and run:**
 
 ```bash
-sudo lsblk -f
 ```
 
 **Identify and write down these key partitions:**
@@ -83,8 +80,6 @@ sudo lsblk -f
 #### Option A: For Btrfs Filesystems (Default on PikaOS)
 
 ```bash
-sudo mkdir -p /mnt
-sudo mount -o subvol=@ /dev/nvme0n1p3 /mnt
 ```
 
 **Note:** The `-o subvol=@` flag is required for Btrfs root subvolumes.
@@ -94,8 +89,6 @@ sudo mount -o subvol=@ /dev/nvme0n1p3 /mnt
 If you did not use Btrfs during installation, omit the subvolume parameter:
 
 ```bash
-sudo mkdir -p /mnt
-sudo mount /dev/nvme0n1p3 /mnt
 ```
 
 ### Step 3: Mount Virtual Filesystems
@@ -103,13 +96,6 @@ sudo mount /dev/nvme0n1p3 /mnt
 **Bind essential host system directories to your mounted installation:**
 
 ```bash
-# Bind proc filesystem for process information
-sudo mount --types proc /proc /mnt/proc
-
-# Bind sys, dev, and run directories (recursive bind)
-sudo mount --rbind /sys /mnt/sys
-sudo mount --rbind /dev /mnt/dev
-sudo mount --rbind /run /mnt/run
 ```
 
 **Set propagation state to slave:**
@@ -117,9 +103,6 @@ sudo mount --rbind /run /mnt/run
 This prevents host environment lockups by making the mounts one-way:
 
 ```bash
-sudo mount --make-rslave /mnt/sys
-sudo mount --make-rslave /mnt/dev
-sudo mount --make-rslave /mnt/run
 ```
 
 ### Step 4: Configure Network Access
@@ -129,7 +112,6 @@ sudo mount --make-rslave /mnt/run
 Required for `apt update`, downloading packages, and other network operations. The `-L` flag dereferences symlinks (common with systemd-resolved):
 
 ```bash
-sudo cp -L /etc/resolv.conf /mnt/etc/resolv.conf
 ```
 
 > 💡 **Tip:** If the above command produces no output or an empty file, try the fallback below instead.
@@ -139,7 +121,6 @@ sudo cp -L /etc/resolv.conf /mnt/etc/resolv.conf
 **Execute the chroot command to enter your installed system as root user:**
 
 ```bash
-sudo chroot /mnt
 ```
 
 You are now operating within your installed PikaOS environment with full root privileges.
@@ -158,14 +139,6 @@ You are now operating within your installed PikaOS environment with full root pr
 **Once repairs are complete, exit the chroot environment carefully:**
 
 ```bash
-# Exit chroot (returns you to live ISO)
-exit
-
-# Unmount all mounted filesystems in reverse order
-sudo umount -R /mnt
-
-# Reboot into your repaired system
-reboot
 ```
 
 > ⚠️ **Important:** Always run `umount -R` before rebooting to ensure all mounts are properly detached.
@@ -184,10 +157,6 @@ reboot
 ### Additional Steps Before Standard Recovery
 
 ```bash
-# Unlock the encrypted partition (replace with your actual partition)
-sudo cryptsetup open /dev/nvme0n1p3 pika-root
-
-# Enter password when prompted
 ```
 
 After unlocking, proceed with **Step 2** of the standard guide, using `/dev/mapper/pika-root` instead of the raw device path.
@@ -200,7 +169,6 @@ After unlocking, proceed with **Step 2** of the standard guide, using `/dev/mapp
 
 Ensure all virtual filesystems are properly mounted:
 ```bash
-ls /mnt/proc /mnt/sys /mnt/dev /mnt/run
 ```
 
 All directories should exist and be accessible.
@@ -209,24 +177,20 @@ All directories should exist and be accessible.
 
 **Test DNS from inside the chroot:**
 ```bash
-nslookup google.com
 ```
 
 If this hangs or returns an error:
 
 1. **Check if the file has content:**
    ```bash
-   cat /mnt/etc/resolv.conf
    ```
 
 2. **Try the fallback copy** (some live ISOs store DNS config in a different location):
    ```bash
-   sudo cp /run/systemd/resolve/resolv.conf /mnt/etc/resolv.conf
    ```
 
 3. **Use public DNS as a last resort:**
    ```bash
-   echo -e "nameserver 8.8.8.8\nnameserver 1.1.1.1" > /mnt/etc/resolv.conf
    ```
 
 4. **Retry your command** (e.g., `apt update`) inside the chroot.

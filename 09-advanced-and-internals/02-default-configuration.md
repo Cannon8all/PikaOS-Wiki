@@ -20,11 +20,6 @@
 - amdgpu module with ci and si support
 
 ```text
-options amdgpu si_support=1
-options amdgpu cik_support=1
-options radeon si_support=0
-options radeon cik_support=0
-blacklist radeon
 ```
 
 ---
@@ -32,13 +27,6 @@ blacklist radeon
 - nvidia module with
 
 ```text
-options nvidia-drm modeset=1 fbdev=1
-options nvidia NVreg_UsePageAttributeTable=1
-options nvidia NVreg_RegistryDwords="OverrideMaxPerf=0x1"
-options nvidia NVreg_PreserveVideoMemoryAllocations=1
-options nvidia NVreg_RegistryDwords=EnableBrightnessControl=1
-options nvidia NVreg_EnableS0ixPowerManagement=1
-options nvidia NVreg_EnableGpuFirmware=0
 ```
 
 ---

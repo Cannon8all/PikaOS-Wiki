@@ -12,7 +12,7 @@
   - [Download URIs Tab](#download-uris-tab)
   - [Transaction Window](#transaction-window)
 - [Flatpak Updates](#flatpak-updates)
-  - [Overview](#overview-flatpak)
+  - [Overview](#overview)
 - [Repository Management](#repository-management)
   - [Add Remote by URL](#add-remote-by-url)
   - [Add Remote by File](#add-remote-by-file)

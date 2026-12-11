@@ -25,13 +25,9 @@
   - [Step 5: Installer Environment Loads](#step-5-installer-environment-loads)
 - [Troubleshooting Boot Issues](#troubleshooting-boot-issues)
   - [Issue: No bootable device found or black screen on USB boot](#issue-no-bootable-device-found-or-black-screen-on-usb-boot)
-  - [Issue: Black screen after selecting boot option](#issue-black-screen-after-selecting-boot-option)
   - [Issue: System boots to existing OS instead of USB](#issue-system-boots-to-existing-os-instead-of-usb)
-  - [Issue: USB appears in boot menu but wont boot](#issue-usb-appears-in-boot-menu-but-wont-boot)
-  - [Issue: Installer hangs during boot sequence](#issue-installer-hangs-during-boot-sequence)
-- [Boot Mode Comparison](#boot-mode-comparison)
 - [Advanced Boot Parameters](#advanced-boot-parameters)
-  - [Available Kernel Parameters](#available-kernel-parameters)
+  - [Advanced Boot Parameters](#advanced-boot-parameters)
   - [How to Use Custom Parameters](#how-to-use-custom-parameters)
 - [Quick Reference: Successful Boot Checklist](#quick-reference-successful-boot-checklist)
 - [Special Cases: Manufacturer-Specific Notes](#special-cases-manufacturer-specific-notes)
@@ -98,14 +94,11 @@
 **Open terminal and run:**
 
 ```bash
-cd ~/Downloads
-md5sum pikaos-gnome-2024.iso
 ```
 
 *Expected output:*
 
 ```
-a1b2c3d4e5f6789012345678901234  pikaos-gnome-2024.iso
 ```
 
 ---
@@ -167,24 +160,11 @@ a1b2c3d4e5f6789012345678901234  pikaos-gnome-2024.iso
 **Procedure:**
 
 ```bash
-# Identify your USB device (look for size match)
-lsblk
-
-# Unmount the USB if mounted
-sudo umount /dev/sdX1
-
-# Write ISO to USB (replace X with correct letter, e.g., sdb)
-sudo dd if=pikaos-gnome-2024.iso of=/dev/sdX bs=4M status=progress conv=fdatasync
-
-# Eject safely after completion
-sudo eject /dev/sdX
 ```
 
 *Expected output:*
 
 ```
-pikaos-gnome-2024.iso: 2.1 GB written in 3m 45s (6.2 MB/s)
-dd: writing to '/dev/sdb': Broken pipe
 ```
 
 > 💡 **Tip:** The `status=progress` flag shows real-time progress, and `conv=fdatasync` ensures data is fully written before completion.
@@ -236,7 +216,6 @@ dd: writing to '/dev/sdb': Broken pipe
 **Solution:** Unmount the USB drive first
 
 ```bash
-sudo umount /dev/sdX1
 ```
 
 Replace `sdX1` with your actual partition (check with `lsblk`).

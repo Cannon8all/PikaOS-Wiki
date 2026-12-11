@@ -85,7 +85,6 @@ Pikabar is designed to receive updates without requiring manual intervention. Ho
 
 1. **Copy base configuration:**
    ```
-cp -r /usr/share/pikabar ~/.config/quickshell
 ```
 
 2. **Update Niri config** to use quickshell instead of pikabar:
@@ -109,7 +108,6 @@ cp -r /usr/share/pikabar ~/.config/quickshell
 If you don't already have a `~/.config/niri` folder, create one:
 
 ```
-mkdir ~/.config/niri
 ```
 
 > 💡 **Tip:** You'll find Niri's config.kdl here after installation. This is where all your customizations will be stored.
@@ -119,8 +117,6 @@ mkdir ~/.config/niri
 **If you currently use Hyprland, uninstall its settings package to prevent conflicts:**
 
 ```
-# Remove Hyprland configuration that may overwrite Niri settings
-pikman remove pika-hyprland-settings
 ```
 
 #### Step 3: Install Niri Desktop Environment
@@ -130,13 +126,11 @@ pikman remove pika-hyprland-settings
 ##### Non-NVIDIA Users
 
 ```
-pikman update && pikman install pika-niri-desktop-minimal pika-niri-settings
 ```
 
 ##### NVIDIA Users
 
 ```
-pikman update && pikman install pika-niri-desktop-minimal pika-niri-settings-nvidia
 ```
 
 > ⚠️ **Warning:** Ensure you select the correct package variant for your GPU to avoid display issues.
@@ -157,18 +151,12 @@ pikman update && pikman install pika-niri-desktop-minimal pika-niri-settings-nvi
 Check for configuration errors:
 
 ```
-# Test configuration syntax
-niri --check-config ~/.config/niri/config.kdl
-
-# Check logs
-journalctl -xe | grep niri
 ```
 
 ### Display Issues on NVIDIA GPU?
 
 Ensure you installed the correct NVIDIA variant:
 ```
-pikman install pika-niri-desktop-minimal pika-niri-settings-nvidia
 ```
 
 Then reboot and select Niri at login.

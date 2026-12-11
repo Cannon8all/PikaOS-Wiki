@@ -14,7 +14,7 @@
 - [Follow Project Progress](#follow-project-progress)
   - [Roadmap View](#roadmap-view)
   - [Changelog](#changelog)
-- [Search & Filter](#search-filter)
+- [Search & Filter](#search--filter)
 - [Community Engagement](#community-engagement)
   - [Voting on Features](#voting-on-features)
   - [Discussion Threads](#discussion-threads)
@@ -104,17 +104,6 @@ Include these details:
 *Example:*
 
 ```markdown
-**Title:** Package manager crashes during upgrade
-
-**Steps:**
-1. Open terminal
-2. Run `pikman upgrade`
-3. Wait for dependency resolution
-
-**Expected:** Packages update successfully
-**Actual:** Terminal shows segmentation fault error
-
-**Environment:** PikaOS 2024.1, NVIDIA GPU system
 ```
 
 ### For Feature Requests
@@ -129,15 +118,6 @@ Include these details:
 *Example:*
 
 ```markdown
-**Title:** Add automatic backup to external drive
-
-**Problem:** Currently need manual commands for backups
-
-**Solution:** Welcome app includes one-click backup option
-
-**Use case:** Weekly automated backups without terminal knowledge
-
-**Alternative:** Could use existing tools like Timeshift with GUI wrapper
 ```
 
 ---

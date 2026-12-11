@@ -10,7 +10,7 @@
   - [Step 3: Choose Sub-component](#step-3-choose-sub-component)
   - [Step 4: Select Your Language](#step-4-select-your-language)
   - [Step 5: Find Untranslated Strings](#step-5-find-untranslated-strings)
-  - [Step 6: Translate & Save](#step-6-translate-save)
+  - [Step 6: Translate & Save](#step-6-translate--save)
 - [Translation Guidelines](#translation-guidelines)
   - [Preserving Formatting](#preserving-formatting)
   - [Common Pitfalls to Avoid](#common-pitfalls-to-avoid)

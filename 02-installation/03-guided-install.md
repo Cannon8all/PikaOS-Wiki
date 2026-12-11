@@ -22,15 +22,13 @@
 - [Confirming Changes Before Installation](#confirming-changes-before-installation)
   - [Review Summary Screen](#review-summary-screen)
   - [Starting Installation](#starting-installation)
-- [Installation Progress Tracking](#installation-progress-tracking)
-  - [What Happens During Installation](#what-happens-during-installation)
 - [Related Guides](#related-guides)
 - [Troubleshooting Installation Issues](#troubleshooting-installation-issues)
-  - [Common Problems & Solutions](#common-problems-solutions)
+  - [Common Problems & Solutions](#common-problems--solutions)
 - [Quick Reference: Recommended Settings](#quick-reference-recommended-settings)
   - [For Most Users (Default Configuration)](#for-most-users-default-configuration)
   - [For Minimal Systems (<128GB Drive)](#for-minimal-systems-128gb-drive)
-  - [For Power Users & Workstations](#for-power-users-workstations)
+  - [For Power Users & Workstations](#for-power-users--workstations)
 
 
 ---
@@ -54,10 +52,6 @@ The guided installer provides an intuitive interface for automatic partitioning,
 ### Installation Flow Chart
 
 ```
-Start → Select Disk → Advanced Options → Review Changes → Install → Reboot
-  ↓              ↓             ↓               ↓            ↓         ↓
-USB Boot   Choose Target    Configure       Confirm All  Begin      First Boot
-                      Partitioning     Settings        Setup
 ```
 
 ---

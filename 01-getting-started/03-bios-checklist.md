@@ -8,7 +8,7 @@
 - [Pre-Installation Checklist](#pre-installation-checklist)
 - [Step-by-Step Verification Guide](#step-by-step-verification-guide)
 - [Advanced Settings (Optional)](#advanced-settings-optional)
-- [Common Issues & Solutions](#common-issues-solutions)
+- [Common Issues & Solutions](#common-issues--solutions)
 - [Manufacturer-Specific Quick Reference](#manufacturer-specific-quick-reference)
 - [After Installation: Re-enabling Secure Boot](#after-installation-re-enabling-secure-boot)
 - [Related Guides](#related-guides)

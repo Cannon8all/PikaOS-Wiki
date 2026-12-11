@@ -4,9 +4,6 @@
 
 ## Table of Contents
 
-- [Basic Profiles Overview](#basic-profiles-overview)
-  - [For NVIDIA GPUs](#for-nvidia-gpus)
-- [Advanced Profiles](#advanced-profiles)
   - [Select Different NVIDIA Driver Versions](#select-different-nvidia-driver-versions)
 - [Important Warnings](#important-warnings)
   - [Driver Version Compatibility](#driver-version-compatibility)

@@ -26,7 +26,6 @@
 The command follows this structure:
 
 ```bash
-pika-paste [options]
 ```
 
 > ℹ️ **Info:** `pika-paste` reads from standard input, so it's designed to be used at the end of a pipe: `<command> | pika-paste`
@@ -61,7 +60,6 @@ pika-paste [options]
 Recommended for support requests:
 
 ```bash
-journalctl -b -1 -p err --no-pager | pika-paste
 ```
 
 > 💡 **Tip:** This includes system context automatically, making it easier for others to help diagnose issues.
@@ -71,7 +69,6 @@ journalctl -b -1 -p err --no-pager | pika-paste
 Use `--no-hwinfo` and specify the language:
 
 ```bash
-cat ~/.config/hypr/hyprland.conf | pika-paste --no-hwinfo --language ini
 ```
 
 ### Paste a Screenshot
@@ -79,13 +76,11 @@ cat ~/.config/hypr/hyprland.conf | pika-paste --no-hwinfo --language ini
 Pipe an image file directly:
 
 ```bash
-pika-paste < screenshot.png
 ```
 
 **Example with specific file:**
 
 ```bash
-pika-paste < ~/Pictures/Screenshots/"Screenshot from 2026-08-07 14-24-10.png"
 ```
 
 > ⚠️ **Note:** Supported image formats: PNG, JPEG, GIF, WebP
@@ -95,7 +90,6 @@ pika-paste < ~/Pictures/Screenshots/"Screenshot from 2026-08-07 14-24-10.png"
 For sensitive data:
 
 ```bash
-cat secrets.log | pika-paste --password "hunter2" --ttl-seconds 3600
 ```
 
 This creates a paste that:

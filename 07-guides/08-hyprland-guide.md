@@ -78,7 +78,6 @@ Modify weather location or temperature units (imperial/Metric):
 
 1. **Copy base configuration:**
    ```bash
-   cp -r /usr/share/pikabar ~/.config/quickshell
    ```
 
 2. **Update exec.conf** to use quickshell instead of pikabar:
@@ -98,11 +97,6 @@ Modify weather location or temperature units (imperial/Metric):
 Check for configuration errors:
 
 ```bash
-# Test configuration syntax
-hyprctl --batch "-e reload"
-
-# Check logs
-journalctl -xe | grep hyprland
 ```
 
 ### Pikabar Not Showing?
@@ -110,7 +104,6 @@ journalctl -xe | grep hyprland
 Verify the process is running:
 
 ```bash
-ps aux | grep pikabar
 ```
 
 If not running, check `exec.conf` for startup errors.

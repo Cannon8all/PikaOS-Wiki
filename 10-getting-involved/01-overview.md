@@ -13,14 +13,14 @@
 - [Localization Contributions](#localization-contributions)
   - [Translation Work](#translation-work)
 - [Community Participation](#community-participation)
-  - [Discussion & Support](#discussion-support)
+  - [Discussion & Support](#discussion--support)
 - [Quick Start Guide](#quick-start-guide)
   - [For Developers](#for-developers)
   - [For Writers](#for-writers)
   - [For Designers](#for-designers)
 - [Contribution Workflow](#contribution-workflow)
 - [Areas Needing Help](#areas-needing-help)
-- [Contact & Resources](#contact-resources)
+- [Contact & Resources](#contact--resources)
 - [Recognition](#recognition)
 - [Related Guides](#related-guides)
 
@@ -93,14 +93,6 @@ See [Feedback & Suggestions](04-feedback.md) for reporting issues.
 
 ### For Developers
 ```bash
-# Clone the repository
-git clone https://github.com/pikaos-community/pikaos
-
-# Explore the codebase
-cd pikaos
-
-# Check contributing guidelines
-cat CONTRIBUTING.md
 ```
 
 ### For Writers

@@ -12,7 +12,7 @@
   - [CoolerControl Installation](#coolercontrol-installation)
   - [General Pattern for Other Repositories](#general-pattern-for-other-repositories)
 - [Important Considerations](#important-considerations)
-  - [Security & Compatibility](#security-compatibility)
+  - [Security & Compatibility](#security--compatibility)
   - [When NOT to Use This Method](#when-not-to-use-this-method)
 - [Troubleshooting](#troubleshooting)
   - [Still Getting Invalid Codename Errors?](#still-getting-invalid-codename-errors)
@@ -34,9 +34,6 @@ You've added a 3rd-party repository for an application, but the installation fai
 Many 3rd-party applications provide automated setup scripts that attempt to detect your distribution:
 
 ```bash
-curl -1sLf \
-'https://dl.cloudsmith.io/public/coolercontrol/coolercontrol/setup.deb.sh' \
-| sudo -E bash
 ```
 
 **The Issue:** These scripts expect standard Debian codenames like sid or trixie, but on PikaOS they receive pika which is **not a valid Debian distribution name**. This causes repository setup to fail unless the 3rd-party repo has created a specific `Pika` branch (which is uncommon).
@@ -54,9 +51,6 @@ Manually provide a valid Debian codename when running the installation script. U
 Add `distro` and `codename` parameters before bash:
 
 ```bash
-curl -1sLf \
-'https://dl.cloudsmith.io/public/coolercontrol/coolercontrol/setup.deb.sh' \
-| sudo -E distro=debian codename=trixie bash
 ```
 
 > 💡 **Tip:** Always verify the script URL is from an official source before running it with elevated privileges.
@@ -70,9 +64,6 @@ curl -1sLf \
 Run their install script with manually specified Debian parameters:
 
 ```bash
-curl -1sLf \
-'https://dl.cloudsmith.io/public/coolercontrol/coolercontrol/setup.deb.sh' \
-| sudo -E distro=debian codename=trixie bash
 ```
 
 Then follow the normal installation steps provided by CoolerControl.
@@ -110,7 +101,6 @@ For any 3rd-party Debian repository setup script:
 Try using sid instead of trixie:
 
 ```bash
-| sudo -E distro=debian codename=sid bash
 ```
 
 ### Repository Key Errors?
@@ -120,7 +110,6 @@ Some repositories require manual key import:
 1. Download the GPG key from the provider's website
 2. Add it to your system's keyring:
    ```bash
-   sudo apt-key add repository-key.gpg
    ```
 
 ---

@@ -27,7 +27,6 @@
 4. Add the following to your game's Steam launch options:
 
 ```bash
-fsr4_on %command%
 ```
 
 5. Launch your game

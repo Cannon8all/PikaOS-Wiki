@@ -6,7 +6,7 @@
 
 - [System Tools & Utilities](#system-tools--utilities)
   - [NVIDIA Optimus Support](#nvidia-optimus-support)
-  - [CPU Scheduler & Performance](#cpu-scheduler-performance)
+  - [CPU Scheduler & Performance](#cpu-scheduler--performance)
 - [Gaming & Multimedia Packages](#gaming--multimedia-packages)
   - [Meta-Packages Available](#meta-packages-available)
 - [Developer Tools & Repositories](#developer-tools--repositories)

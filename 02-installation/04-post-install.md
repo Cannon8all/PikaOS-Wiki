@@ -6,7 +6,7 @@
 
 - [First Boot Experience](#first-boot-experience)
   - [Immediate Actions After Installation](#immediate-actions-after-installation)
-- [Desktop Loading & Welcome Wizard](#desktop-loading-welcome-wizard)
+- [Desktop Loading & Welcome Wizard](#desktop-loading--welcome-wizard)
   - [First Boot Sequence](#first-boot-sequence)
 - [Welcome App Overview](#welcome-app-overview)
   - [What the Welcome App Helps Configure](#what-the-welcome-app-helps-configure)
@@ -90,8 +90,6 @@ The Welcome app (Pika Hub) is PikaOS's central configuration interface, designed
 **Run system updates immediately after first boot:**
 
 ```bash
-# Update package lists and upgrade installed packages
-pikman upgrade
 ```
 
 **What this does:**
@@ -124,11 +122,6 @@ pikman upgrade
 **Select appropriate software sources via Welcome app or terminal:**
 
 ```bash
-# View available repository options
-pikman repo list
-
-# Enable additional repositories (if needed)
-sudo pikman repo enable extra
 ```
 
 > 💡 **Tip:** Most users should keep default repository settings. Additional repositories are only needed for specific hardware or software requirements.

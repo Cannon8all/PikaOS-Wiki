@@ -49,7 +49,6 @@ Use your system settings application to add printers through the graphical inter
 For advanced users or server environments, install all required components via terminal:
 
 ```bash
-pikman install cups cups-filters cups-pk-helper printer-driver-all
 ```
 
 **Components installed:**
@@ -73,7 +72,6 @@ After installing CUPS components:
 Check that CUPS is running:
 
 ```bash
-`systemctl` status cups
 ```
 
 Expected output should show `active (running)`.
@@ -86,18 +84,14 @@ Expected output should show `active (running)`.
 
 1. **Check USB/Network Connection:**
    ```bash
-   `lsusb`  # For USB printers
-   `ip a`   # Verify network connectivity for network printers
    ```
 
 2. **Restart CUPS Service:**
    ```bash
-   sudo `systemctl` restart cups
    ```
 
 3. **Check Printer Queue Status:**
    ```bash
-   `lpstat` -p
    ```
 
 ### Print Jobs Stuck in Queue?
@@ -105,9 +99,6 @@ Expected output should show `active (running)`.
 Clear the print queue:
 
 ```bash
-`cupsdisable` `<printer-name>`
-`cancel` all
-`cupsenable` `<printer-name>`
 ```
 
 Replace `<printer-name>` with your actual printer name from `lpstat -p`.

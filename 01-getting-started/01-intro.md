@@ -12,7 +12,6 @@
 - [System Specifications Overview](#system-specifications-overview)
 - [Related Guides](#related-guides)
 - [Quick Start Checklist](#quick-start-checklist)
-- [Troubleshooting & Support](#troubleshooting-support)
 
 ---
 

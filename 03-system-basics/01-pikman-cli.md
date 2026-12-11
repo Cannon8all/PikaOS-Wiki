@@ -8,12 +8,11 @@
   - [Basic Commands](#basic-commands)
 - [Global Options](#global-options)
 - [Available Commands](#available-commands)
-  - [pikman install](#pikman-install-install-packages)
-  - [pikman remove](#pikman-remove-remove-packages)
-  - [pikman search](#pikman-search-find-packages)
-  - [pikman show](#pikman-show-package-details)
-  - [pikman update](#pikman-update-update-database)
-  - [pikman upgrade](#pikman-upgrade-upgrade-system)
+  - [pikman install](#pikman-install--install-packages)
+  - [pikman remove](#pikman-remove--remove-packages)
+  - [pikman search](#pikman-search--find-packages)
+  - [pikman show](#pikman-show--package-details)
+  - [pikman upgrade](#pikman-upgrade--upgrade-system)
 - [System Updates](#system-updates)
 - [Native Application Management](#native-application-management)
 - [Container Management](#container-management)
@@ -30,20 +29,6 @@
 **Quick Start:**
 
 ```bash
-# Update package database
-pikman update
-
-# Search for applications
-pikman search firefox
-
-# Install an application
-pikman install firefox
-
-# Remove an application
-pikman remove firefox
-
-# Upgrade all packages
-pikman upgrade
 ```
 
 ---
@@ -82,11 +67,6 @@ Use these flags to install packages from different distributions:
 **Example:**
 
 ```bash
-# Install from AUR
-pikman --aur install youtube-music
-
-# Install from Fedora
-pikman --fedora install vim
 ```
 
 ---
@@ -98,11 +78,6 @@ pikman --fedora install vim
 Install one or more native PikaOS packages:
 
 ```bash
-# Install a single package
-pikman install git
-
-# Install multiple packages
-pikman install git vim htop
 ```
 
 ### pikman remove — Remove Packages
@@ -110,7 +85,6 @@ pikman install git vim htop
 Remove an installed package:
 
 ```bash
-pikman remove firefox
 ```
 
 > ⚠️ **Warning:** Use `pikman purge` for a more thorough removal of an application and its dependencies.
@@ -120,11 +94,6 @@ pikman remove firefox
 Search for available packages:
 
 ```bash
-# Search by name
-pikman search terminal
-
-# Search with regex pattern
-pikman search '^gimp'
 ```
 
 ### pikman show — Package Details
@@ -132,7 +101,6 @@ pikman search '^gimp'
 Display detailed information about a package:
 
 ```bash
-pikman show firefox
 ```
 
 
@@ -142,7 +110,6 @@ pikman show firefox
 Upgrade all installed packages to their latest versions:
 
 ```bash
-pikman upgrade
 ```
 
 ---
@@ -152,8 +119,6 @@ pikman upgrade
 For system-wide updates, use:
 
 ```bash
-# Update and upgrade in one command
-pikman upgrade
 ```
 
 > 💡 **Best Practice:** Schedule regular updates to keep your system secure and up-to-date with the latest packages.
@@ -169,7 +134,6 @@ Pikman can be used to search for, install, and remove native applications found 
 To search for an application in the repository use the `search` command:
 
 ```bash
-pikman search fish
 ```
 
 **Installing:**
@@ -177,7 +141,6 @@ pikman search fish
 Once you have found the name of the application as it is listed in the repository, install it with the `install` command:
 
 ```bash
-pikman install fish
 ```
 
 > ✅ **Note:** Applications installed by Pikman in the CLI will automatically appear in your application launcher with no additional steps required.
@@ -187,7 +150,6 @@ pikman install fish
 To remove a package, use the `remove` command:
 
 ```bash
-pikman remove fish
 ```
 
 ---
@@ -201,7 +163,6 @@ Pikman allows you to install packages from other distributions using Global Opti
 Initialize the container you wish to install a package from:
 
 ```bash
-pikman --aur init
 ```
 
 Pikman will initialize a new container by downloading the appropriate files and setting them within the APX application.
@@ -213,7 +174,6 @@ Pikman will initialize a new container by downloading the appropriate files and 
 Ensure you use the exact package name that your container's distribution uses:
 
 ```bash
-pikman --aur install youtube-music
 ```
 
 > ⚠️ **Warning:** If the installation fails, verify the exact package name in your target distribution. An incorrect name will cause the installation to fail.
@@ -223,7 +183,6 @@ pikman --aur install youtube-music
 Make container packages visible in your GUI application launcher:
 
 ```bash
-pikman --aur export youtube-music
 ```
 
 ### Removing from Application Launcher
@@ -231,7 +190,6 @@ pikman --aur export youtube-music
 Remove a package from the launcher without uninstalling it:
 
 ```bash
-pikman --aur unexport youtube-music
 ```
 
 > ℹ️ **Info:** Unexporting only removes the launcher entry, not the installed application. Use `remove` to uninstall from your system.

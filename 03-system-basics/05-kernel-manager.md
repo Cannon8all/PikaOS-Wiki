@@ -6,7 +6,6 @@
 
 - [Main Page](#main-page)
   - [Version Information](#version-information)
-  - [Navigation Buttons](#navigation-buttons)
 - [Kernel Version Page](#kernel-version-page)
   - [Interface Elements](#interface-elements)
   - [Kernel Package Entry Format](#kernel-package-entry-format)
@@ -18,7 +17,6 @@
   - [Scheduler Selection Options](#scheduler-selection-options)
   - [Scheduler Mode Selection](#scheduler-mode-selection)
   - [Scheduler Flags](#scheduler-flags)
-  - [Navigation & Actions](#navigation-actions)
 - [Related Guides](#related-guides)
 
 ---
@@ -51,8 +49,6 @@ This screen displays all available kernel packages that can be installed on Pika
 Each kernel version shows:
 
 ```text
-PikaOS Linux Kernel 6.15.0
-6.15.0-10|pika8    ✔ linux-image-6.15.0-pikaos ✔
 ```
 
 **Breakdown:**

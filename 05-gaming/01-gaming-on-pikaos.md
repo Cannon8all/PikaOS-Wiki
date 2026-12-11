@@ -38,7 +38,7 @@ PikaOS ships with the latest graphics drivers out of the box. Your GPU is ready 
 - [Steam Shader Pre-caching](#steam-shader-pre-caching)
   - [Increasing the Shader Cache Size](#increasing-the-shader-cache-size)
     - [Configure Shader Cache Size](#configure-shader-cache-size)
-- [falcond Performance Daemon](#falcond)
+- [falcond Performance Daemon](#falcond-performance-daemon)
   - [Features](#features)
 - [Troubleshooting Proton](#troubleshooting-proton)
   - [Capturing and Sharing Proton Logs](#capturing-and-sharing-proton-logs)
@@ -51,7 +51,6 @@ PikaOS ships with the latest graphics drivers out of the box. Your GPU is ready 
 Install all essential gaming tools:
 
 ```bash
-pikman i pika-gameutils-meta
 ```
 
 > 💡 **Tip:** You can also install this package via the **PikaOS Welcome** app.
@@ -138,7 +137,6 @@ In Steam, right-click the game, select **Properties**, and type the command into
 %command% stands for the game's normal start command. Steam replaces it with the real command when you press Play. Everything you write around it changes how the game is started:
 
 ```bash
-VARIABLE=value program %command% -game-argument
 ```
 
 ### Command Structure
@@ -152,7 +150,6 @@ VARIABLE=value program %command% -game-argument
 You can combine as many as you like, separated by spaces:
 
 ```bash
-PROTON_LOG=1 mangohud %command% -novid
 ```
 
 > ⚠️ If a game won't start after you change its launch options, clear the box and try one option at a time. A typo is the most common cause.
@@ -197,7 +194,6 @@ DLSS is NVIDIA's technology for upscaling and frame generation on RTX GPUs. Game
 In the game's Steam launch options, enter:
 
 ```bash
-nv_dlss_full_4x %command%
 ```
 
 This does three things:
@@ -215,7 +211,6 @@ Start the game and open its graphics settings. Turn on DLSS, and turn on frame g
 Some games don't support the NGX updater used by the command above. For those games, use this instead:
 
 ```bash
-nv_dlss_override_4x %command%
 ```
 
 It applies the same overrides but doesn't update the DLSS files for you. You have to replace them yourself:
@@ -229,7 +224,6 @@ It applies the same overrides but doesn't update the DLSS files for you. You hav
 To run a game on the dedicated NVIDIA GPU instead of the integrated one:
 
 ```bash
-__NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia __VK_LAYER_NV_optimus=NVIDIA_only %command%
 ```
 
 ### AMD Commands
@@ -244,7 +238,6 @@ __NV_PRIME_RENDER_OFFLOAD=1 __GLX_VENDOR_LIBRARY_NAME=nvidia __VK_LAYER_NV_optim
 To run a game on the dedicated AMD GPU instead of the integrated one:
 
 ```bash
-DRI_PRIME=1 %command%
 ```
 
 ---
@@ -254,7 +247,6 @@ DRI_PRIME=1 %command%
 Gamescope runs the game inside its own small window or fullscreen session. It's useful for fixing resolution or scaling problems, capping the framerate, and upscaling.
 
 ```bash
-gamescope -W 2560 -H 1440 -r 144 -f -- %command%
 ```
 
 The `--` separates Gamescope's options from the game. Everything before it is for Gamescope; %command% comes after it.
@@ -284,25 +276,21 @@ The `--` separates Gamescope's options from the game. Everything before it is fo
 #### Example: 1080p Upscaling
 
 ```bash
-gamescope -w 1920 -h 1080 -W 2560 -H 1440 -r 144 -F fsr -f -- %command%
 ```
 
 #### Example: Integer Scaling with VRR
 
 ```bash
-gamescope -W 2560 -H 1440 -S integer -e --adaptive-sync -f -- %command%
 ```
 
 #### Example: Borderless Window Mode
 
 ```bash
-gamescope -W 2560 -H 1440 -b --force-grab-cursor --mangoapp -- %command%
 ```
 
 #### Example: Framerate Capping
 
 ```bash
-gamescope -W 2560 -H 1440 -r 60 -f -- %command%
 ```
 
 ---
@@ -331,13 +319,11 @@ Compiled shaders are stored on your system and reused later. By default, the cac
 **Create the config directory if it doesn't exist:**
 
 ```bash
-mkdir -p ~/.config/environment.d
 ```
 
 **Create and open the file in nano:**
 
 ```bash
-nano ~/.config/environment.d/gaming.conf
 ```
 
 **Paste the correct configuration line below:**
@@ -345,13 +331,11 @@ nano ~/.config/environment.d/gaming.conf
 **AMD**:
 
 ```bash
-MESA_SHADER_CACHE_MAX_SIZE=12G
 ```
 
 **NVIDIA**:
 
 ```bash
-__GL_SHADER_DISK_CACHE_SIZE=12000000000
 ```
 
 Save with `Ctrl + O`, press `Enter`, then exit nano with `Ctrl + X`. Log out and back in for the change to apply.
@@ -393,7 +377,6 @@ To turn on Proton logging for a game:
 2. Under **Launch Options**, enter:
 
 ```bash
-PROTON_LOG=1 %command%
 ```
 
 The next time you start the game, Proton writes a log file to your home folder named steam-[AppID].log. For example, Counter-Strike 2 has AppID 730, so its log is steam-730.log.

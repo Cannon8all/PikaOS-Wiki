@@ -13,16 +13,7 @@
   - [Root partition](#root-partition)
   - [Home partition (optional)](#home-partition-optional)
 - [Install PikaOS](#install-pikaos)
-- [Post-Installation Setup](#post-installation-setup)
-  - [Update Your System](#update-your-system)
-  - [Install Gaming Tools (Optional)](#install-gaming-tools-optional)
-  - [Set Up Secure Boot (Optional)](#set-up-secure-boot-optional)
-  - [Configure Your Display](#configure-your-display)
-- [Dual-Boot Tips](#dual-boot-tips)
   - [Boot Order](#boot-order)
-  - [Updating Windows](#updating-windows)
-  - [File Sharing Between Windows and Linux](#file-sharing-between-windows-and-linux)
-- [Related Guides](#related-guides)
 
 ---
 

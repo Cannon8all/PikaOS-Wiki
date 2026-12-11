@@ -5,7 +5,7 @@
 ## Table of Contents
 
 - [Important Requirements](#important-requirements)
-- [Installation & Setup](#installation-setup)
+- [Installation & Setup](#installation--setup)
   - [Step 1: Update System](#step-1-update-system)
   - [Step 2: Install Required Packages](#step-2-install-required-packages)
   - [Step 3: Configure Btrfs Snapshots](#step-3-configure-btrfs-snapshots)
@@ -43,7 +43,6 @@ Before proceeding, ensure your system meets these requirements:
 ### Step 1: Update System
 
 ```bash
-pikman update
 ```
 
 ### Step 2: Install Required Packages
@@ -51,7 +50,6 @@ pikman update
 Install Snapper and related tools from the PikaOS repository:
 
 ```bash
-pikman install snapper snapper-gui
 ```
 
 ### Step 3: Configure Btrfs Snapshots
@@ -59,7 +57,6 @@ pikman install snapper snapper-gui
 Create the default snapshot configuration for your root filesystem:
 
 ```bash
-sudo snapper create-config /
 ```
 
 ### Step 4: Set Up rEFInd Integration
@@ -67,10 +64,6 @@ sudo snapper create-config /
 Enable automatic boot entry creation for snapshots:
 
 ```bash
-sudo `mkdir` -p /var/lib/refind-btrfs
-sudo `chmod` 755 /var/lib/refind-btrfs
-`pikman` install pika-refind-btrfs-hooks refind-btrfs
-sudo `systemctl` enable refind-btrfs --now
 ```
 
 ---
@@ -101,13 +94,11 @@ After completing the setup, **reboot your system**. You should see:
 Check if Snapper is properly configured:
 
 ```bash
-sudo `snapper` list
 ```
 
 If no snapshots appear, verify your boot partition label:
 
 ```bash
-`lsblk` -f | `grep` PikaOS
 ```
 
 ### Secure Boot Conflicts
@@ -126,7 +117,6 @@ Snapper with UKIs may cause issues when `Secure Boot` is enabled. Consider:
 For advanced users, customize snapshot creation rules:
 
 ```bash
-sudo `snapper` create-config / --type `SINGLE` --after-options 'retention=5'
 ```
 
 This creates snapshots with a retention policy of 5 versions.
@@ -136,7 +126,6 @@ This creates snapshots with a retention policy of 5 versions.
 Create manual snapshots for specific points (e.g., before major updates):
 
 ```bash
-sudo `snapper` create --description "Before update" --type `single`
 ```
 
 ---

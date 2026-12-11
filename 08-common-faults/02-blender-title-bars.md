@@ -43,7 +43,6 @@ The Blender team is working on resolving this issue. You can track progress at t
 Launch Blender from a terminal using environment variables to force X11 mode:
 
 ```
-WAYLAND_DISPLAY="" blender & disown
 ```
 
 **What this does:**
@@ -59,7 +58,6 @@ Install **Menu Libre** to edit the application launcher:
 #### Step 1: Install Menu Libre
 
 ```
-pikman install menulibre
 ```
 
 #### Step 2: Edit Blender Entry
@@ -69,7 +67,6 @@ pikman install menulibre
 3. Add this to the command line field:
 
 ```
-Exec=env WAYLAND_DISPLAY= blender %f
 ```
 
 4. Save changes
@@ -85,7 +82,6 @@ Edit the Blender desktop file directly:
 **Add or modify this line:**
 
 ```
-Exec=env WAYLAND_DISPLAY= blender %f
 ```
 
 > 💡 **Tip:** After making changes to desktop files, log out and back in for the changes to take effect.

@@ -39,25 +39,21 @@ It works by managing CPU core affinity and system power profiles when launching 
 When used in Steam game cmd line options:
 
 ```bash
-falcon %command%
 ```
 
 When used from the terminal:
 
 ```bash
-falcon apptolaunch
 ```
 
 If you have environment variables to set put them in front:
 
 ```bash
-PROTON_LOG=1 falcon %command%
 ```
 
 If you want to chainload other apps (e.g. MangoHud) they go after:
 
 ```bash
-falcon mangohud %command%
 ```
 
 If you want to use it in Heroic launcher, check the configuration below.
@@ -71,15 +67,6 @@ The configuration file is stored at ` ~/.config/falcon/config.json`
 ### Configuration options
 
 ```jsonc
-{
-  `"force_lscpu"`: false,          // Force using lscpu instead of AMD detection
-  "thread_count": 16,            // Number of threads to use
-  "override_thread_count": false, // Override automatic thread count detection
-  "enable_performance_mode": true, // Enable performance power profile
-  "disable_taskset": false,       // Disable CPU core pinning
-  "custom_taskset": "",          // Custom core list (e.g., "0,1,2,3")
-  "lscpu_core_strategy": "HighestFreq" // Core selection strategy: "HighestFreq" or "Sequential"
-}
 ```
 
 ### Core Selection Strategies

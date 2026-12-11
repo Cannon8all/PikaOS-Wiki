@@ -44,7 +44,6 @@ falcond is a powerful system daemon designed to automatically optimize your Linu
 falcond is available on PikaOS via the falcond package or through the pika-gameutils-meta metapackage. It's also packaged by Nobora and CachyOS. For other distributions, check your package manager or build from source.
 
 ```bash
-pikman install falcond
 ```
 
 ---
@@ -54,11 +53,6 @@ pikman install falcond
 The configuration file is located at `/etc/falcond/config.conf`. It will be generated automatically on first run:
 
 ```ini
-enable_performance_mode = true
-scx_sched = none
-scx_sched_props = default
-vcache_mode = none
-profile_mode = none
 ```
 
 This is global configuration. All options other than profile_mode override individual game profiles.
@@ -88,7 +82,6 @@ falcond supports different profile modes for different device types:
 To set a profile mode, add this to your config file:
 
 ```ini
-profile_mode = "handheld"  # or "htpc" or "none"
 ```
 
 ---
@@ -102,14 +95,6 @@ Game profiles are stored in `/usr/share/falcond/profiles/` and define specific o
 ### Example Profile
 
 ```ini
-name = "game.exe"
-performance_mode = true
-scx_sched = bpfland
-scx_sched_props = gaming
-vcache_mode = cache
-start_script = "/home/user/start.sh"
-stop_script = "notify-send 'game stopped'"
-idle_inhibit = false
 ```
 
 ### Available Options
@@ -134,12 +119,10 @@ falcond supports user-specific profiles that override system profiles. User prof
 1. Create the directory if it doesn't exist:
 
    ```bash
-   sudo mkdir -p /usr/share/falcond/profiles/user/
    ```
 2. Create a profile file with the game's name:
 
    ```bash
-   sudo nano /usr/share/falcond/profiles/user/game.conf
    ```
 3. Add your custom settings
 
@@ -152,13 +135,11 @@ User profiles follow the same format as system profiles but will override any sy
 To restart the daemon:
 
 ```bash
-sudo systemctl restart falcond
 ```
 
 To check the status:
 
 ```bash
-sudo systemctl status falcond
 ```
 
 ---
@@ -168,46 +149,11 @@ sudo systemctl status falcond
 Check the detailed status of falcond by reading the status file (also available at `/tmp/falcond-status` for apps like MangoHud):
 
 ```bash
-cat /var/lib/falcond/status
 ```
 
 **Example output:**
 
 ```text
-FEATURES:
-  Performance Mode: Available
-
-CONFIG:
-  Profile Mode: none
-  Global VCache Mode: none
-  Global SCX Scheduler: none
-
-AVAILABLE_SCX_SCHEDULERS:
-  - scx_bpfland
-  - scx_cosmos
-  - scx_flash
-  - scx_lavd
-  - scx_p2dq
-  - scx_tickless
-  - scx_rustland
-  - scx_rusty
-
-LOADED_PROFILES: 7
-
-ACTIVE_PROFILE: cs2
-
-QUEUED_PROFILES:
-  (None)
-
-RESTORE_STATE:
-  SCX Scheduler: (None)
-  Power Profile: power-saver
-
-CURRENT_STATUS:
-  Performance Mode: Active
-  VCache Mode: cache
-  SCX Scheduler: none
-  Screensaver Inhibit: Active
 ```
 
 ---
