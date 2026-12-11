@@ -112,4 +112,6 @@ If not running, check `exec.conf` for startup errors.
 
 ## Related Guides
 
+* [**Noctalia-Shell V5 for Hyprland**](09-noctalia-hyprland.md) — Noctalia shell setup on Hyprland
+* [**Otter-Shell for Hyprland**](10-otter-shell-hyprland.md) — Otter shell setup on Hyprland (deprecated)
 * [**Wiki Home**](../README.md) — Complete PikaOS documentation hub

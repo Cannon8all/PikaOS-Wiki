@@ -36,7 +36,7 @@ When selecting different NVIDIA driver versions, be aware of these consideration
 - **Version mismatches** - Using mismatched driver and kernel versions can cause kernel panics and prevent the system from booting
 - **Experimental builds** - Experimental drivers are clearly labeled in the Device Manager and never set as defaults
 
-> 💡 **Recommendation:** Always check the [PikaOS Forum](https://forum.pikaos.dev) before downgrading to an older driver version. Other users may have encountered similar compatibility issues with documented solutions.
+> 💡 **Recommendation:** Always check the [PikaOS Discord](https://discord.gg/Ky4tUXkMZE) before downgrading to an older driver version. Other users may have encountered similar compatibility issues with documented solutions.
 
 ---
 

@@ -30,4 +30,6 @@
 
 ## Related Guides
 
+* [**Bootloader & Initramfs**](03-bootloader-and-initramfs.md) — System internals reference
+* [**PikaOS Additions**](04-additions.md) — System enhancements & packages
 * [**Wiki Home**](../README.md) — Complete PikaOS documentation hub

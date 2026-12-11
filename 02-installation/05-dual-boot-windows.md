@@ -88,3 +88,11 @@ Make sure PikaOS appears in your boot menu (rEFInd handles this by default). You
 - Windows Boot Manager
 - PikaOS (your main bootloader)
 - PikaOS `Secure Boot` (if you enabled it)
+
+---
+
+## Related Guides
+
+* [**Preparing USB and Booting**](02-prepare-usb-and-boot.md) — Write the ISO to USB and boot the installer
+* [**Secure Boot Setup Guide**](../07-guides/04-secure-boot.md) — Enable Secure Boot for enhanced security
+* [**Common Troubleshooting Steps**](../08-common-faults/01-common-troubleshooting-steps.md) — Fix issues after installing

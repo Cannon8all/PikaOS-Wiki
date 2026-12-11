@@ -165,4 +165,6 @@ Then reboot and select Niri at login.
 
 ## Related Guides
 
+* [**Noctalia Shell for Niri**](12-noctalia-niri.md) — Noctalia shell setup on Niri
+* [**Otter-Shell for Niri**](13-otter-shell-niri.md) — Otter shell setup on Niri (deprecated)
 * [**Wiki Home**](../README.md) — Complete PikaOS documentation hub

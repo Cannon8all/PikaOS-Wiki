@@ -258,6 +258,8 @@ After completing initial setup, explore these topics in order:
 * [**Dual Boot Windows**](05-dual-boot-windows.md) — Safe Windows coexistence configuration and setup
 * [**Pikman CLI Guide**](../03-system-basics/01-pikman-cli.md) — Command-line package management
 * [**Kernel Manager**](../03-system-basics/05-kernel-manager.md) — Update and manage kernel versions
+* [**Automount Disks**](../07-guides/02-automount-disks.md) — Mount extra drives automatically
+* [**CUPS Printer Stack**](../07-guides/03-cups-printers.md) — Install and configure printers
 * [**Secure Boot Setup**](../07-guides/04-secure-boot.md) — Enable Secure Boot for enhanced security (optional)
 * [**Common Troubleshooting Steps**](../08-common-faults/01-common-troubleshooting-steps.md) — Comprehensive troubleshooting guide
 

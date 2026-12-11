@@ -198,3 +198,4 @@ If this hangs or returns an error:
 ## Related Guides
 
 * [**Secure Boot Setup Guide**](./04-secure-boot.md) — Secure boot configuration reference
+* [**Snapper Btrfs**](05-snapper-btrfs.md) — Automatic snapshots and boot entries

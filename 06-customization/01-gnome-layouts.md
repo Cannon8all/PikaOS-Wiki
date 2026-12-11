@@ -86,3 +86,5 @@ Before switching layouts, be aware of these limitations:
 ## Related Guides
 
 * [**Pikman CLI Guide**](../03-system-basics/01-pikman-cli.md) — Command-line package management
+* [**Hyprland Guide**](../07-guides/08-hyprland-guide.md) — Tiling Wayland compositor setup on PikaOS
+* [**Niri Guide**](../07-guides/11-niri-guide.md) — Dynamic tiling Wayland compositor setup on PikaOS

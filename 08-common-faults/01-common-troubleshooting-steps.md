@@ -50,6 +50,12 @@ Stuck on a problem? Find your issue below and jump to the fix.
 | **AMD GPU KWin crashes (RX 7000/9000)** | [AMD GPU KWin Crashes](#amd-gpu-kwin-crashes-rx-70009000-series) |
 | **rEFInd missing after BIOS update** | [Reinstall rEFInd After a BIOS Update](#reinstall-refind-after-a-bios-update) |
 | **Graphics stack fails after supergfxctl mode change** | [Restore supergfxctl to Default](#restore-supergfxctl-to-default) |
+| **Blender title bars missing in GNOME** | [Blender Missing Title Bars](02-blender-title-bars.md) |
+| **Boot crash with booster + SCSI + LUKS** | [Booster and SCSI LUKS Crash](03-booster-scsi-luks-crash.md) |
+| **GTK3 themes don't stick** | [GTK3 Themes Don't Stick](04-gtk3-themes-dont-stick.md) |
+| **Stuttering or performance issues with LACT** | [LACT Stuttering Fix](06-lact-stuttering.md) |
+| **NVIDIA apps crash with GTK/GSK renderer** | [NVIDIA GTK GSK Crash](07-nvidia-gtk-gsk-crash.md) |
+| **Suspend/wake up problems** | [Suspend/Wake Up Fix](08-suspend-wake-fix.md) |
 
 ---
 
@@ -260,3 +266,4 @@ System recovery and diagnostics:
 
 * [**Chroot from a Live ISO**](../07-guides/06-chrooting-from-a-live-iso.md) — Restore system when boot fails
 * [**Secure Boot Setup**](../07-guides/04-secure-boot.md) — Enable Secure Boot for enhanced security
+* [**PikaOS Paste**](../03-system-basics/06-pika-paste.md) — Share logs cleanly when asking for help

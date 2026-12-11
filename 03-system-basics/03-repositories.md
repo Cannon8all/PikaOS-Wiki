@@ -125,6 +125,8 @@ The **Custom Repository** contains:
 
 ## Related Guides
 
+* [**3rd-Party Debian Repositories**](../07-guides/01-3rd-party-debian-repos.md) — Add external package sources safely
+* [**PikaOS Additions**](../09-advanced-and-internals/04-additions.md) — System enhancements & packages
 * [**Pikman CLI Guide**](01-pikman-cli.md) — Command-line package management
 * [**Pikman GUI**](02-pikman-gui.md) — Graphical software manager for package management
 * [**Kernel Manager**](05-kernel-manager.md) — Switch between kernel versions safely

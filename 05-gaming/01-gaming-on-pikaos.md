@@ -387,3 +387,6 @@ The next time you start the game, Proton writes a log file to your home folder n
 
 * [**Proton Versions Guide**](02-falcond.md) — Choose the right compatibility layer
 * [**Falcon Gamemode**](03-falcon-gamemode.md) — Alternative gaming performance profile
+* [**NVIDIA DLSS Switcher**](04-nvidia-dlss-switcher.md) — Toggle DLSS upscaling per game
+* [**AMD FSR4 Switcher**](05-amd-fsr4-switcher.md) — Upscaling for AMD GPUs
+* [**Winboat**](../07-guides/07-winboat.md) — Run Windows applications on PikaOS

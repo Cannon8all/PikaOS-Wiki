@@ -46,7 +46,7 @@ You can start LACT from your app launcher, or run it via terminal:
 ```bash
 ```
 
-**Official Package Info:** [LACT on GitHub](https://github.com/ilyazoliatov/lact)
+**Official Package Info:** [LACT on GitHub](https://github.com/ilya-zlobintsev/LACT)
 
 ---
 

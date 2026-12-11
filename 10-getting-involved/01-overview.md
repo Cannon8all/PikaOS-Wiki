@@ -33,7 +33,7 @@ PikaOS thrives on community contributions! Whether you're a developer, designer,
 ## Development Contributions
 
 ### Code & Packages
-- **GitHub Repository**: Report bugs, suggest features, or submit pull requests on [PikaOS GitHub](https://github.com/pika-community)
+- **Git Server**: Report bugs, suggest features, or submit pull requests on [PikaOS Git](https://git.pika-os.com/)
 - **Package Maintenance**: Help maintain PikaOS-specific packages in the AUR or official repos
 - **Kernel Customization**: Contribute to the PikaOS kernel patches and configurations
 
@@ -135,8 +135,8 @@ We're always looking for contributors in these areas:
 
 ## Contact & Resources
 
-- **Discussions**: [GitHub Discussions](https://github.com/pikaos-community/discussions)
-- **Issues**: [GitHub Issues](https://github.com/pikaos-community/issues)
+- **Discussions**: [PikaOS Discord](https://discord.gg/Ky4tUXkMZE)
+- **Issues**: [PikaOS Git server](https://git.pika-os.com/)
 - **Documentation Standards**: [Writing Guidelines](02-documentation-guidelines.md)
 - **Translation**: [Weblate Platform](https://hosted.weblate.org/engage/pikaos/)
 
