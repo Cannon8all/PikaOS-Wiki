@@ -14,9 +14,6 @@
 - [Important Considerations](#important-considerations)
   - [Security & Compatibility](#security--compatibility)
   - [When NOT to Use This Method](#when-not-to-use-this-method)
-- [Troubleshooting](#troubleshooting)
-  - [Still Getting Invalid Codename Errors?](#still-getting-invalid-codename-errors)
-  - [Repository Key Errors?](#repository-key-errors)
 - [Related Guides](#related-guides)
 
 ---
@@ -100,28 +97,6 @@ For any 3rd-party Debian repository setup script:
 - If the application provides a native PikaOS package (use that instead)
 - If the repository already supports Debian testing/unstable directly
 - For critical production systems where stability is paramount
-
----
-
-## Troubleshooting
-
-### Still Getting Invalid Codename Errors?
-
-Try using sid instead of trixie:
-
-```bash
-| sudo -E distro=debian codename=sid bash
-```
-
-### Repository Key Errors?
-
-Some repositories require manual key import:
-
-1. Download the GPG key from the provider's website
-2. Add it to your system's keyring:
-   ```bash
-   sudo apt-key add repository-key.gpg
-   ```
 
 ---
 
