@@ -331,7 +331,7 @@ Once you've confirmed all details:
 * [**BIOS Checklist**](../01-getting-started/03-bios-checklist.md) — Configure BIOS settings before installation
 * [**Preparing USB and Booting**](02-prepare-usb-and-boot.md) — Write ISO to USB, verify checksum, boot the installer
 * [**Post-Install Setup**](04-post-install.md) — Essential initial configuration steps after installation completes
-* [**Dual Boot Windows**](06-dual-boot-windows.md) — Safe Windows coexistence configuration and setup
+* [**Dual Boot Windows**](05-dual-boot-windows.md) — Safe Windows coexistence configuration and setup
 * [**Secure Boot Setup**](../07-guides/04-secure-boot.md) — Enable Secure Boot for enhanced security (optional)
 
 ---

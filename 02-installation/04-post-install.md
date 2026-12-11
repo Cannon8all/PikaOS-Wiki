@@ -262,7 +262,7 @@ After completing initial setup, explore these topics in order:
 * [**BIOS Checklist**](../01-getting-started/03-bios-checklist.md) — Configure BIOS settings before installation
 * [**Preparing USB and Booting**](02-prepare-usb-and-boot.md) — Write ISO to USB, verify checksum, boot the installer
 * [**Guided Installation**](03-guided-install.md) — Automated partitioning with advanced filesystem options
-* [**Dual Boot Windows**](06-dual-boot-windows.md) — Safe Windows coexistence configuration and setup
+* [**Dual Boot Windows**](05-dual-boot-windows.md) — Safe Windows coexistence configuration and setup
 * [**Pikman CLI Guide**](../03-system-basics/01-pikman-cli.md) — Command-line package management
 * [**Kernel Manager**](../03-system-basics/05-kernel-manager.md) — Update and manage kernel versions
 * [**Secure Boot Setup**](../07-guides/04-secure-boot.md) — Enable Secure Boot for enhanced security (optional)

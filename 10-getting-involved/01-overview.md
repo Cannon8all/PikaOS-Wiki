@@ -74,7 +74,7 @@ See our [Documentation Guidelines](02-documentation-guidelines.md) for writing s
 - **Community Review**: Help review and approve translation suggestions
 - **Language Teams**: Join or lead a language team
 
-See [Translating with Weblate](../11-contributing/01-translate-weblate.md) for details.
+See [Translating with Weblate](03-translate-weblate.md) for details.
 
 ---
 
@@ -85,7 +85,7 @@ See [Translating with Weblate](../11-contributing/01-translate-weblate.md) for d
 - **User Support**: Help other users with questions and troubleshooting
 - **Feedback**: Share your experience and suggestions
 
-See [Feedback & Suggestions](../11-contributing/02-feedback.md) for reporting issues.
+See [Feedback & Suggestions](04-feedback.md) for reporting issues.
 
 ---
 

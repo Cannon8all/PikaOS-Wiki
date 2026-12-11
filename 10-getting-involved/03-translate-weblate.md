@@ -217,4 +217,4 @@ Monitor your contributions:
 
 ## Related Guides
 
-* [**Getting Involved Overview**](../10-getting-involved/01-overview.md#documentation-contributions) — Community contribution paths reference
+* [**Getting Involved Overview**](01-overview.md#documentation-contributions) — Community contribution paths reference

@@ -239,4 +239,4 @@ Make the most of the project board:
 
 ## Related Guides
 
-* [**Getting Involved Overview**](../10-getting-involved/01-overview.md#community-participation) — Community contribution paths reference
+* [**Getting Involved Overview**](01-overview.md#community-participation) — Community contribution paths reference

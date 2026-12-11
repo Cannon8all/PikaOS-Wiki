@@ -237,6 +237,5 @@ You can always ask for further advice on the [`PikaOS Discord`](https://discord.
 
 System recovery and diagnostics:
 
-* [**Boot Failure Recovery**](../02-installation/13-boot-failure-recovery.md) — Restore system when boot fails
-* [**Secure Boot Setup**](../../05-secure-boot/01-overview.md) — Enable Secure Boot for enhanced security
-* [**Terminal Access on Black Screen**](../02-installation/10-accessing-the-terminal.md) — Get to terminal on black screen
+* [**Chroot from a Live ISO**](../07-guides/06-chrooting-from-a-live-iso.md) — Restore system when boot fails
+* [**Secure Boot Setup**](../07-guides/04-secure-boot.md) — Enable Secure Boot for enhanced security

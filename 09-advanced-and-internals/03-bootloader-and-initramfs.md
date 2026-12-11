@@ -145,7 +145,7 @@ The booster-generated initramfs includes:
 
 - [Secure Boot Setup Guide](../07-guides/04-secure-boot.md) - How to enable and configure Secure Boot
 - [Gaming on PikaOS](../05-gaming/01-gaming-on-pikaos.md#troubleshooting-proton) - Proton troubleshooting with bootloader context
-- [Dual-Boot Windows](../02-installation/06-dual-boot-windows.md) - Bootloader configuration for dual-boot systems
+- [Dual-Boot Windows](../02-installation/05-dual-boot-windows.md) - Bootloader configuration for dual-boot systems
 
 ---
 
