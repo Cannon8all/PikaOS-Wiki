@@ -60,20 +60,6 @@ curl -1sLf \
 
 ---
 
-## Examples
-
-### CoolerControl Installation
-
-Run their install script with manually specified Debian parameters:
-
-```bash
-curl -1sLf \
-'https://dl.cloudsmith.io/public/coolercontrol/coolercontrol/setup.deb.sh' \
-| sudo -E distro=debian codename=trixie bash
-```
-
-Then follow the normal installation steps provided by CoolerControl.
-
 ### General Pattern for Other Repositories
 
 For any 3rd-party Debian repository setup script:
