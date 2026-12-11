@@ -40,8 +40,8 @@ The desktop environment determines your graphical interface and workflow style. 
 
 | Version              | Description                               | Link                                                                   |
 |:-------------------- |:----------------------------------------- |:---------------------------------------------------------------------- |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download GNOME ISO](https://pika-os.com/download/gnome)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download GNOME NVIDIA ISO](https://pika-os.com/download/gnome-nvidia) |
+| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download GNOME ISO](https://pika-os.com/#editions)               |
+| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download GNOME NVIDIA ISO](https://pika-os.com/#editions) |
 
 > 💡 **Tip:** GNOME is perfect if you want the computer to stay out of your way and focus on your work.
 
@@ -60,8 +60,8 @@ The desktop environment determines your graphical interface and workflow style. 
 
 | Version              | Description                               | Link                                                               |
 |:-------------------- |:----------------------------------------- |:------------------------------------------------------------------ |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download KDE ISO](https://pika-os.com/download/kde)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download KDE NVIDIA ISO](https://pika-os.com/download/kde-nvidia) |
+| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download KDE ISO](https://pika-os.com/#editions)               |
+| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download KDE NVIDIA ISO](https://pika-os.com/#editions) |
 
 > 💡 **Tip:** KDE Plasma is ideal if you want a familiar Windows-like experience with endless customization options.
 
@@ -80,8 +80,8 @@ The desktop environment determines your graphical interface and workflow style. 
 
 | Version              | Description                               | Link                                                                         |
 |:-------------------- |:----------------------------------------- |:---------------------------------------------------------------------------- |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download Hyprland ISO](https://pika-os.com/download/hyprland)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download Hyprland NVIDIA ISO](https://pika-os.com/download/hyprland-nvidia) |
+| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download Hyprland ISO](https://pika-os.com/#editions)               |
+| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download Hyprland NVIDIA ISO](https://pika-os.com/#editions) |
 
 > 💡 **Tip:** Hyprland is perfect if you want a modern tiling workflow with beautiful animations already dialed in.
 
@@ -100,8 +100,8 @@ The desktop environment determines your graphical interface and workflow style. 
 
 | Version              | Description                               | Link                                                                 |
 |:-------------------- |:----------------------------------------- |:-------------------------------------------------------------------- |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download Niri ISO](https://pika-os.com/download/niri)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download Niri NVIDIA ISO](https://pika-os.com/download/niri-nvidia) |
+| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download Niri ISO](https://pika-os.com/#editions)               |
+| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download Niri NVIDIA ISO](https://pika-os.com/#editions) |
 
 > 💡 **Tip:** Niri is ideal if you want to experiment with a unique tiling approach and learn by using it.
 
@@ -120,8 +120,8 @@ The desktop environment determines your graphical interface and workflow style. 
 
 | Version              | Description                               | Link                                                                     |
 |:-------------------- |:----------------------------------------- |:------------------------------------------------------------------------ |
-| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download COSMIC ISO](https://pika-os.com/download/cosmic)               |
-| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download COSMIC NVIDIA ISO](https://pika-os.com/download/cosmic-nvidia) |
+| **Standard Edition** | Open-source drivers for AMD/Intel         | [Download COSMIC ISO](https://pika-os.com/#editions)               |
+| **NVIDIA Edition**   | Pre-configured proprietary NVIDIA drivers | [Download COSMIC NVIDIA ISO](https://pika-os.com/#editions) |
 
 > ⚠️ **Note:** COSMIC is in early development by System76. The PikaOS COSMIC edition may be experimental and subject to change.
 

@@ -82,7 +82,7 @@
 
 **Procedure:**
 
-1. Go to the [official PikaOS download page](https://pika-os.com/download)
+1. Go to the [official PikaOS download page](https://pika-os.com/#editions)
 2. Right-click your chosen download button
 3. Select **Copy link address**
 4. Open a new browser tab and paste URL
