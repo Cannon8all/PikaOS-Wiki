@@ -78,6 +78,7 @@ lact
 As a precaution, reboot your system after making these changes:
 
 ```bash
+sudo reboot
 ```
 
 > 💡 **Tip:** After rebooting, verify that the settings persist by checking them again in LACT before launching games.

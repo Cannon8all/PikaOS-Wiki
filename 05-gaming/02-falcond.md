@@ -44,6 +44,7 @@ falcond is a powerful system daemon designed to automatically optimize your Linu
 falcond is available on PikaOS via the falcond package or through the pika-gameutils-meta metapackage. It's also packaged by Nobora and CachyOS. For other distributions, check your package manager or build from source.
 
 ```bash
+pikman install falcond
 ```
 
 ---

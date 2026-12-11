@@ -59,6 +59,7 @@ pikman install gnome-disk-utility
 Open the application from your menu or by running:
 
 ```bash
+disks
 ```
 
 The application will display as **"Disks - Disk Image Writer"** or simply **"Disks"**.
@@ -117,6 +118,14 @@ After making all changes:
 To confirm your configuration is correct:
 
 ```bash
+# Check if disk is in fstab
+cat /etc/fstab | grep -i your-drive-label
+
+# List currently mounted filesystems
+mount | grep your-drive-label
+
+# View mount options
+findmnt your-drive-label-or-mount-point
 ```
 
 ---
@@ -146,14 +155,18 @@ To confirm your configuration is correct:
 
 1. **Verify fstab entry exists:**
    ```bash
+   cat /etc/fstab
    ```
 
 2. **Check mount point permissions:**
    ```bash
+   ls -la /mnt/your-mount-point
+   sudo chown $USER:$USER /mnt/your-mount-point
    ```
 
 3. **Review system logs for errors:**
    ```bash
+   journalctl -xe | grep -i mount
    ```
 
 ### GUI Options Grayed Out?

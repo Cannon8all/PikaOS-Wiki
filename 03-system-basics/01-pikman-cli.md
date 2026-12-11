@@ -29,6 +29,20 @@
 **Quick Start:**
 
 ```bash
+# Update package database
+pikman update
+
+# Search for applications
+pikman search firefox
+
+# Install an application
+pikman install firefox
+
+# Remove an application
+pikman remove firefox
+
+# Upgrade all packages
+pikman upgrade
 ```
 
 ---
@@ -67,6 +81,11 @@ Use these flags to install packages from different distributions:
 **Example:**
 
 ```bash
+# Install from AUR
+pikman --aur install youtube-music
+
+# Install from Fedora
+pikman --fedora install vim
 ```
 
 ---
@@ -104,6 +123,7 @@ pikman search fish
 Display detailed information about a package:
 
 ```bash
+pikman show firefox
 ```
 
 

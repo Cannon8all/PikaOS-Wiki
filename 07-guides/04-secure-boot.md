@@ -111,6 +111,11 @@ mokutil --sb-state
 
 **Expected output:**
 ```
+SecureBoot: enabled
+
+or
+
+Secure Boot is enabled on this machine.
 ```
 
 If you see `SecureBoot`: disabled, return to Step 4.

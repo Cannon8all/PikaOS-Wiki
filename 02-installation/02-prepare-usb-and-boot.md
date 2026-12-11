@@ -101,6 +101,7 @@ md5sum filename.iso
 *Expected output:*
 
 ```
+a1b2c3d4e5f6789012345678901234  filename.iso
 ```
 
 ---
@@ -162,11 +163,24 @@ md5sum filename.iso
 **Procedure:**
 
 ```bash
+# Identify your USB device (look for size match)
+lsblk
+
+# Unmount the USB if mounted
+sudo umount /dev/sdX1
+
+# Write ISO to USB (replace X with correct letter, e.g., sdb)
+sudo dd if=filename.iso of=/dev/sdX bs=4M status=progress conv=fdatasync
+
+# Eject safely after completion
+sudo eject /dev/sdX
 ```
 
 *Expected output:*
 
 ```
+filename.iso: 2.1 GB written in 3m 45s (6.2 MB/s)
+dd: writing to '/dev/sdb': Broken pipe
 ```
 
 > 💡 **Tip:** The `status=progress` flag shows real-time progress, and `conv=fdatasync` ensures data is fully written before completion.
@@ -218,6 +232,7 @@ md5sum filename.iso
 **Solution:** Unmount the USB drive first
 
 ```bash
+sudo umount /dev/sdX1
 ```
 
 Replace `sdX1` with your actual partition (check with `lsblk`).

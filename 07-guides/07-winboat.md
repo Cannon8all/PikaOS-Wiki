@@ -197,6 +197,8 @@ Avoid on-demand mode if you frequently switch between Linux and Windows apps.
 Check Podman service status:
 
 ```bash
+systemctl --user status podman.socket
+podman info
 ```
 
 ### Connection Issues with FreeRDP?
@@ -204,6 +206,7 @@ Check Podman service status:
 Verify port `3389` is not blocked by firewall:
 
 ```bash
+sudo ufw allow 3389/tcp
 ```
 
 ---

@@ -63,6 +63,7 @@ Here are some general troubleshooting steps you can attempt:
 **1. Check Current Wake Sources**
 
 ```
+cat /proc/acpi/wakeup
 ```
 
 This shows which devices are enabled to wake your system. Look for entries marked with `*enabled`.
@@ -72,6 +73,7 @@ This shows which devices are enabled to wake your system. Look for entries marke
 To disable a device that's causing wake issues:
 
 ```
+sudo echo DEVICENAME | sudo tee /proc/acpi/wakeup
 ```
 
 Replace DEVICENAME with the actual device identifier from the list above.

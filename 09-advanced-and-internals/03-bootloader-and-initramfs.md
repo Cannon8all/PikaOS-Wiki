@@ -96,6 +96,11 @@ PikaOS uses a chain of trust approach for Secure Boot:
 ### How It Works
 
 ```
+Boot sequence with Secure Boot:
+┌─────────┐    ┌──────────────┐    ┌──────────┐    ┌─────────┐
+│BIOS/UEFI│───▶│   Shim       │───▶│ rEFInd   │───▶│ Kernel  │
+└─────────┘    └──────────────┘    └──────────┘    └─────────┘
+                    (Microsoft signed)                (PikaOS signed)
 ```
 
 ---
@@ -107,6 +112,14 @@ PikaOS uses a chain of trust approach for Secure Boot:
 The `/boot/efi` partition typically contains:
 
 ```
+/boot/efi/
+├── BOOT/              # Microsoft fallback folder
+│   └── bootx64.efi    # Shim bootloader (default entry)
+├── refind/            # rEFInd in standard mode
+│   ├── refind_x64.efi
+│   └── drivers_x64/
+└── BOOT.refind/       # Alternative fallback for shim
+    └── refind_x64.efi
 ```
 
 When Secure Boot is enabled:

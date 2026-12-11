@@ -63,6 +63,7 @@ KWIN_FORCE_SW_CURSOR=1
 **4. Reboot Your System**
 
 ```bash
+sudo reboot
 ```
 
 ---

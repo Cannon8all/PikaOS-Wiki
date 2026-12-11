@@ -46,6 +46,7 @@ If you need to identify which USB drive is causing the issue:
 2. Check dmesg output for SCSI device detection:
 
 ```bash
+dmesg | grep -i scsi
 ```
 
 ---

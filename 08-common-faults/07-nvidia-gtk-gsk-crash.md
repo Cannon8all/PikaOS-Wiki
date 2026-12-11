@@ -40,6 +40,7 @@ You have two options:
 Update your system to get the latest NVIDIA driver version, which may include fixes for this compatibility issue:
 
 ```bash
+pikman upgrade
 ```
 
 After upgrading, reboot and test if GTK applications work properly.
@@ -75,6 +76,7 @@ echo -e "GSK_RENDERER=opengl" | tee -a ~/.config/environment.d/gsk.conf
 For the environment variable to take effect, log out of your session and back in (or reboot):
 
 ```bash
+sudo reboot
 ```
 
 > 💡 **Tip:** This setting applies system-wide to all GTK applications. You can verify it's active by checking if GTK apps launch without crashing.

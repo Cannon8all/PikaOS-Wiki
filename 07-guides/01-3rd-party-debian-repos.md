@@ -54,6 +54,9 @@ Manually provide a valid Debian codename when running the installation script. U
 Add `distro` and `codename` parameters before bash:
 
 ```bash
+curl -1sLf \
+'https://dl.cloudsmith.io/public/coolercontrol/coolercontrol/setup.deb.sh' \
+| sudo -E distro=debian codename=trixie bash
 ```
 
 > 💡 **Tip:** Always verify the script URL is from an official source before running it with elevated privileges.
@@ -107,6 +110,7 @@ For any 3rd-party Debian repository setup script:
 Try using sid instead of trixie:
 
 ```bash
+| sudo -E distro=debian codename=sid bash
 ```
 
 ### Repository Key Errors?
@@ -116,6 +120,7 @@ Some repositories require manual key import:
 1. Download the GPG key from the provider's website
 2. Add it to your system's keyring:
    ```bash
+   sudo apt-key add repository-key.gpg
    ```
 
 ---

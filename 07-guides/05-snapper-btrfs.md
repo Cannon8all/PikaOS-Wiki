@@ -101,11 +101,13 @@ After completing the setup, **reboot your system**. You should see:
 Check if Snapper is properly configured:
 
 ```bash
+sudo snapper list
 ```
 
 If no snapshots appear, verify your boot partition label:
 
 ```bash
+lsblk -f | grep PikaOS
 ```
 
 ### Secure Boot Conflicts
@@ -124,6 +126,7 @@ Snapper with UKIs may cause issues when `Secure Boot` is enabled. Consider:
 For advanced users, customize snapshot creation rules:
 
 ```bash
+sudo snapper create-config / --type SINGLE --after-options 'retention=5'
 ```
 
 This creates snapshots with a retention policy of 5 versions.
@@ -133,6 +136,7 @@ This creates snapshots with a retention policy of 5 versions.
 Create manual snapshots for specific points (e.g., before major updates):
 
 ```bash
+sudo snapper create --description "Before update" --type single
 ```
 
 ---

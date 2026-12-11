@@ -35,6 +35,15 @@ Welcome to the PikaOS Wiki documentation standards! This guide explains how to w
 All headings (H1, H2, H3) should be **clean without emojis**. Use descriptive, clear titles:
 
 ```markdown
+# Gaming on PikaOS
+
+## Quick Start
+
+Install all essential gaming tools:
+
+## Which Proton Version Should I Use?
+
+**Proton** is the compatibility layer that lets Windows games run on Linux.
 ```
 
 ### Emoji Usage
@@ -64,6 +73,13 @@ Emojis are **only used inside callout boxes and informational sections**, never 
 Use horizontal rules to separate major sections and improve readability:
 
 ```markdown
+## Section Title
+
+Content here.
+
+---
+
+## Next Section
 ```
 
 **Best practice:** Place a `---` after the introduction paragraph before the first H2 heading, and between major subsections.
@@ -74,14 +90,17 @@ Highlight important information using blockquotes:
 
 **Tips:**
 ```markdown
+> 💡 **Tip:** This is helpful advice for users.
 ```
 
 **Warnings:**
 ```markdown
+> ⚠️ **Warning:** Important cautionary note here.
 ```
 
 **Informational:**
 ```markdown
+> ℹ️ **Info:** Additional context or reference information.
 ```
 
 ---
@@ -101,10 +120,14 @@ Convert lists of settings, comparisons, or metrics into tables:
 Show expected output for commands to help users verify results:
 
 ```bash
+pikman upgrade
 ```
 
 *Expected output:*
 ```
+Reading package lists... Done
+Building dependency tree... Done
+2 upgraded, 0 newly installed, 0 to remove and 0 not upgraded.
 ```
 
 ---
@@ -116,6 +139,10 @@ Show expected output for commands to help users verify results:
 At the bottom of each file, include a "Related Guides" section using this format:
 
 ```markdown
+## Related Guides
+
+* [**Title**](./relative-path.md) — Brief description (5-8 words) explaining relevance
+* [**Another Guide**](../parent-folder/file.md) — Another brief description
 ```
 
 **Rules:**
@@ -129,6 +156,7 @@ At the bottom of each file, include a "Related Guides" section using this format
 In body text and callout boxes, use standard markdown links without bolding:
 
 ```markdown
+Check our [BIOS Checklist](../01-getting-started/03-bios-checklist.md) for details.
 ```
 
 **Rules:**
@@ -145,6 +173,7 @@ In body text and callout boxes, use standard markdown links without bolding:
 Use backticks for technical terms, variables, and commands:
 
 ```
+The `pikman install` command installs packages.
 ```
 
 ### Bold Leading Phrases
@@ -152,6 +181,8 @@ Use backticks for technical terms, variables, and commands:
 In lists, bold the leading phrase to guide the reader's eye:
 
 ```markdown
+- **Automatic detection**: Finds running games automatically
+- **Per-game profiles**: Each game can have custom settings
 ```
 
 ---

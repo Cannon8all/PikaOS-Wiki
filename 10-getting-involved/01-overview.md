@@ -93,6 +93,14 @@ See [Feedback & Suggestions](04-feedback.md) for reporting issues.
 
 ### For Developers
 ```bash
+# Clone the repository
+git clone https://github.com/pikaos-community/pikaos
+
+# Explore the codebase
+cd pikaos
+
+# Check contributing guidelines
+cat CONTRIBUTING.md
 ```
 
 ### For Writers

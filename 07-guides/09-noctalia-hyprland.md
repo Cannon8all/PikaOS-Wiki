@@ -32,6 +32,7 @@ Complete installation and configuration guide for Noctalia-Shell on Hyprland des
 Before editing configuration files, backup your previous configuration:
 
 ```bash
+cp -r ~/.config/hypr ~/.config/hypr.backup
 ```
 
 Backup location: `~/.config/hypr`
@@ -205,6 +206,7 @@ size = { 1080, 920 },
 
 For a quick restart without logging out:
 ```bash
+hyprctl reload
 ```
 
 ---

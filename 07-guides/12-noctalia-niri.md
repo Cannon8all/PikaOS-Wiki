@@ -140,6 +140,7 @@ Niri has a built-in window switcher. Choose which one you prefer:
 
 **Option 1 - Use Niri's native:**
 ```kdl
+# Keep your existing Niri window switcher
 ```
 
 **Option 2 - Use Noctalia-Shell's:**
@@ -193,6 +194,10 @@ To ensure the wallpaper layer renders correctly, update your `layer-rule`:
 
 **Replace:**
 ```kdl
+layer-rule {
+    match namespace="^otter-wallpaper$"
+    place-within-backdrop true
+}
 ```
 
 **With:**

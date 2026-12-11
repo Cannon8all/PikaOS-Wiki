@@ -59,6 +59,7 @@ Install **Menu Libre** to edit the application launcher:
 #### Step 1: Install Menu Libre
 
 ```
+pikman install menulibre
 ```
 
 #### Step 2: Edit Blender Entry
