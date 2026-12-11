@@ -97,6 +97,7 @@ Read in order: overview → prepare USB → install → post-install.
 | [Niri Guide](07-guides/11-niri-guide.md) | Configure the Niri compositor |
 | [Noctalia Shell (Niri)](07-guides/12-noctalia-niri.md) | Noctalia shell setup for Niri |
 | [Otter-Shell (Niri)](07-guides/13-otter-shell-niri.md) | Otter-Shell setup for Niri |
+| [DualSense Controller Fix](07-guides/14-dualsense-controller-fix.md) | Stop the DualSense touchpad acting as a mouse |
 
 ### Troubleshooting
 
