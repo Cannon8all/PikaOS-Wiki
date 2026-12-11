@@ -19,9 +19,6 @@
 - [LUKS-Encrypted Installation Recovery](#luks-encrypted-installation-recovery)
   - [Pre-Requisites for Encrypted Systems](#pre-requisites-for-encrypted-systems)
   - [Additional Steps Before Standard Recovery](#additional-steps-before-standard-recovery)
-- [Troubleshooting](#troubleshooting)
-  - [Chroot Fails with "Permission Denied"?](#chroot-fails-with-permission-denied)
-  - [DNS Resolution Fails Inside Chroot?](#dns-resolution-fails-inside-chroot)
 - [Related Guides](#related-guides)
 
 ---
@@ -181,38 +178,6 @@ sudo cryptsetup luksOpen /dev/nvme0n1p3 pikaos-root
 After unlocking, proceed with **Step 2** of the standard guide, using `/dev/mapper/pikaos-root` instead of the raw device path.
 
 ---
-
-## Troubleshooting
-
-### Chroot Fails with "Permission Denied"?
-
-Ensure all virtual filesystems are properly mounted:
-```bash
-```
-
-All directories should exist and be accessible.
-
-### DNS Resolution Fails Inside Chroot?
-
-**Test DNS from inside the chroot:**
-```bash
-```
-
-If this hangs or returns an error:
-
-1. **Check if the file has content:**
-   ```bash
-   ```
-
-2. **Try the fallback copy** (some live ISOs store DNS config in a different location):
-   ```bash
-   ```
-
-3. **Use public DNS as a last resort:**
-   ```bash
-   ```
-
-4. **Retry your command** (e.g., `apt update`) inside the chroot.
 
 ## Related Guides
 
