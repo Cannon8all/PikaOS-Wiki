@@ -100,11 +100,11 @@ Read in order: overview → prepare USB → install → post-install.
 
 ### Troubleshooting
 
-Start with the common steps page — it covers boot failures, greeter issues, keyboard problems, and legacy NVIDIA cards.
+Start with the common steps page — it covers terminal access, boot failures and bluescreens, greeter issues, keyboard problems, legacy NVIDIA cards, and supergfxctl/rEFInd recovery.
 
 | Document | Description |
 |----------|-------------|
-| [Common Troubleshooting Steps](08-common-faults/01-common-troubleshooting-steps.md) | Quick-reference table for diagnosing any issue |
+| [Common Troubleshooting Steps](08-common-faults/01-common-troubleshooting-steps.md) | Fixes for failed updates, broken display managers, keyboard problems, and graphical lockouts |
 | [Blender Title Bars](08-common-faults/02-blender-title-bars.md) | Wayland title bar fix for GNOME |
 | [Booster SCSI LUKS Crash](08-common-faults/03-booster-scsi-luks-crash.md) | Boot failure workaround |
 | [GTK3 Themes Don't Stick](08-common-faults/04-gtk3-themes-dont-stick.md) | Theme persistence fix |

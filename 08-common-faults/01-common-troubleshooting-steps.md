@@ -2,6 +2,10 @@
 
 ---
 
+A collection of fixes for the most frequently reported PikaOS issues: failed updates, broken display managers, keyboard problems, and being locked out of a graphical session.
+
+---
+
 ## Table of Contents
 
 - [Using `PikaOS Paste` for Logs](#using-pikaos-paste-for-logs)
@@ -23,6 +27,8 @@
   - [Step 4: Save and Reboot](#step-4-save-and-reboot)
 - [AMD GPU KWin Crashes (RX 7000/9000 Series)](#amd-gpu-kwin-crashes-rx-70009000-series)
 - [Bluescreen on Boot](#bluescreen-on-boot)
+- [Reinstall rEFInd After a BIOS Update](#reinstall-refind-after-a-bios-update)
+- [Restore supergfxctl to Default](#restore-supergfxctl-to-default)
 - [Additional Support](#additional-support)
 - [Related Documentation](#related-documentation)
 
@@ -42,6 +48,8 @@ Stuck on a problem? Find your issue below and jump to the fix.
 | **Keyboard layout wrong** | [Keyboard Layout Problems](#keyboard-layout-problems) |
 | **Older NVIDIA card (GTX 10 series and earlier)** | [Legacy NVIDIA Cards](#legacy-nvidia-cards-10-series-and-earlier) |
 | **AMD GPU KWin crashes (RX 7000/9000)** | [AMD GPU KWin Crashes](#amd-gpu-kwin-crashes-rx-70009000-series) |
+| **rEFInd missing after BIOS update** | [Reinstall rEFInd After a BIOS Update](#reinstall-refind-after-a-bios-update) |
+| **Graphics stack fails after supergfxctl mode change** | [Restore supergfxctl to Default](#restore-supergfxctl-to-default) |
 
 ---
 
@@ -129,8 +137,8 @@ If neither option works, you can still reach your installed system by chrooting 
 1. Press **Ctrl+Alt+F3** to start a TTY terminal
 2. Log in and proceed with commands below:
 
-```
-pikman install pika-nvidia-driver kernel-pika-kernel
+```bash
+pikman i pika-nvidia-driver kernel-pika-kernel
 ```
 
 After logging back in, you can remove the faulty or unsupported kernel using the PikaOS Kernel Manager if needed.
@@ -161,7 +169,7 @@ sudo dpkg --configure -a
 pikman upgrade
 ```
 
-> ⚠️ **Note:** If you can't type at all (not even at login manager or in TTY), use [Access Terminal on Black Screen](#access-terminal-on-black-screen) to get into a terminal first, then run the commands above.
+> ⚠️ **Note:** If you can't type at all (not even at login manager or in TTY), use [Troubleshooting Black Screen Boot](#troubleshooting-black-screen-boot) to get into a terminal first, then run the commands above.
 
 ---
 
@@ -181,7 +189,7 @@ sudo nano /etc/otter-shell/otter-greeter/otter-greeter-hyprland.lua
 
 ### Step 3: Add or Edit Keyboard Layout Line
 
-Add (or edit) this line in the `config.kdl` file:
+Add (or edit) this line in the otter-greeter Hyprland config:
 
 ```
 kb_layout = "gb",
@@ -214,18 +222,41 @@ A temporary workaround (forcing a software cursor) is available until an upstrea
 1. Press **Tab** in the rEFInd bootloader
 2. Select an older kernel or try safe mode
 
-If that fails, follow [Access Terminal on Black Screen](#access-terminal-on-black-screen) to get terminal access for further troubleshooting.
+If that fails, follow [Troubleshooting Black Screen Boot](#troubleshooting-black-screen-boot) to get terminal access for further troubleshooting.
 
 ---
 
-## Reinstall rEFInd when a BIOS update accidentally removes it.
+## Reinstall rEFInd After a BIOS Update
+
 BIOS updates can sometimes clear the NVRAM entries, which removes rEFInd from the boot menu. To reinstall it, run:
 
->`sudo refind-install`
+```bash
+sudo refind-install
+```
 
-If you can't boot into your installed system, chroot from a live ISO first using the How to Chroot guide.
-[Chrooting from a Live ISO in PikaOS](https://wiki.pika-os.com/en/guides-wiki/Chrooting-from-a-Live-ISO-in-PikaOS)
+> ℹ️ **Note:** If you can't boot into your installed system, chroot from a live ISO first: [Chrooting from a Live ISO](../07-guides/06-chrooting-from-a-live-iso.md)
 
+---
+
+## Restore supergfxctl to Default
+
+If `supergfxctl` was set to a mode your GPU does not support, the graphics stack may fail to start correctly. Restore it to the default hybrid mode:
+
+### Option 1: From a TTY
+
+```bash
+supergfxctl --mode Hybrid
+```
+
+### Option 2: Edit the config directly
+
+```bash
+sudo nano /etc/supergfxd.conf
+```
+
+Set the mode to `Hybrid`, then save with **Ctrl+O** and exit with **Ctrl+X**.
+
+---
 
 ## Additional Support
 
