@@ -107,11 +107,12 @@ Update **APT** and **Flatpak** with Pikman, switch kernels and schedulers, manag
 
 ## Quick Start Checklist
 
-Before you begin, ensure you have:
+Before you begin, make sure you have:
 
-1. ✅ **Downloaded the ISO:** Get the latest PikaOS image from our website
-2. ✅ **Created installation media:** USB drive (8GB minimum recommended)
-3. ✅ **Backed up important data:** Always backup before major system changes
-4. ✅ **Checked hardware compatibility:** Verify your components are supported
+1. ✅ **Downloaded the ISO:** Grab the latest PikaOS image from [pika-os.com](https://pika-os.com/#editions)
+2. ✅ **Verified the checksum:** Confirm the download isn't corrupted — see [Verify ISO Integrity](../02-installation/02-prepare-usb-and-boot.md#verify-iso-integrity-recommended)
+3. ✅ **Created installation media:** USB drive, 8 GB minimum
+4. ✅ **Checked your firmware:** Secure Boot, CSM and SATA settings — see the [BIOS Checklist](./03-bios-checklist.md)
+5. ✅ **Backed up your data:** The installer erases the target drive
 
-> 💡 **Tip:** Review the [BIOS Checklist](./03-bios-checklist.md) to ensure your firmware is properly configured for Linux installation.
+> 💡 **Tip:** A few minutes in the BIOS checklist now saves a failed install later.

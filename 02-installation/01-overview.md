@@ -1,99 +1,53 @@
-# PikaOS Installation Overview Guide
+# PikaOS Installation Overview
 
 ---
 
 ## Table of Contents
 
-- [Phase 1: Before You Install — What You Need](#phase-1-before-you-install---what-you-need)
-- [Phase 2: Installation Process](#phase-2-installation-process)
-- [Phase 3: First Boot & Setup](#phase-3-first-boot-setup)
-- [Quick Reference Summary](#quick-reference-summary)
+- [Phase 1: Before You Install](#phase-1-before-you-install)
+- [Phase 2: Install](#phase-2-install)
+- [Phase 3: First Boot](#phase-3-first-boot)
+- [Stuck During Installation?](#stuck-during-installation)
 - [Related Guides](#related-guides)
 
 ---
 
-## Phase 1: Before You Install — What You Need
-
-> ⚠️ **Before you begin:** Complete every item below. Skipping a step is the most common cause of installation failures.
+This page is the map for the whole install. Follow the phases in order — the actual instructions live on the linked pages, so nothing here repeats them.
 
 ---
 
-### Required
+## Phase 1: Before You Install
 
-| # | Item | Details |
-|---|---|---|
-| 1 | **A PikaOS ISO** | Choose your edition and GPU variant — see [Editions Guide](../01-getting-started/02-editions.md) |
-| 2 | **USB drive (8 GB+)** | Will be erased — back up any data on it first |
-| 3 | **A verified download** | Check the ISO checksum — see [Preparing USB and Booting](02-prepare-usb-and-boot.md#verify-iso-integrity-recommended) |
-| 4 | **Correct BIOS/UEFI settings** | Secure Boot disabled, CSM disabled, UEFI-only, SATA set to AHCI — see [BIOS Checklist](../01-getting-started/03-bios-checklist.md) |
-| 5 | **Backed-up personal files** | The installer erases the target drive |
+Decide what you're installing and get the machine ready.
 
----
+- **[Introduction](../01-getting-started/01-intro.md)** — what PikaOS is, plus the pre-install checklist
+- **[Editions Guide](../01-getting-started/02-editions.md)** — GNOME, KDE, Hyprland, Niri or COSMIC, and whether you need the NVIDIA ISO
+- **[BIOS Checklist](../01-getting-started/03-bios-checklist.md)** — Secure Boot, CSM, UEFI mode and SATA settings
 
-## Phase 2: Installation Process
-
-### Step 1: Write ISO to USB Drive
-
-**Windows:**
-
-- **[Rufus](https://rufus.ie)** — Fast, reliable, no installation required
-- **[Balena Etcher](https://www.balena.io/etcher)** — Simple GUI, cross-platform
-
-**Linux:**
-
-- **GNOME Disks** — Pre-installed on GNOME desktops; use "Restore Disk Image" (the disk icon with an arrow)
-- **[Fedora Media Writer](https://docs.fedoraproject.org/en-US/fedora-media-writer/)** — Also works for non-Fedora ISOs; simple and reliable
-
-> ⚠️ **Warning:** Using dd incorrectly can erase your hard drive. If you're not comfortable with the command line, use one of the tools above instead.
+> ⚠️ **Don't skip this phase.** Rushing past the firmware and ISO checks is the most common reason installs fail.
 
 ---
 
-### Step 2: Boot the Installer
+## Phase 2: Install
 
-**Access boot menu:**
+- **[Preparing USB and Booting](02-prepare-usb-and-boot.md)** — verify the ISO, write it to a USB stick and boot from it
+- **[Guided Installation](03-guided-install.md)** — the automated, step-by-step install
 
-- Restart computer and press boot key (F12, F10, Esc, or Del)
-- Select USB drive from boot options
-- Boot into PikaOS live environment
-
-> 💡 **Tip:** If Secure Boot is enabled, you may need to disable it temporarily for the installer to boot.
+Installing next to Windows instead? Use the **[Dual Boot with Windows](05-dual-boot-windows.md)** guide for this phase.
 
 ---
 
-### Step 3: Partition and Install
+## Phase 3: First Boot
 
-**Using the installer:**
-
-1. Launch **Install PikaOS to Hard Drive**
-2. Choose installation type (guided or manual partitioning)
-3. Select target drive and partitions
-4. Begin installation process
-
-> 💡 **Tip:** See the [Guided Installation Guide](03-guided-install.md) for detailed step-by-step instructions.
+- **[Post-Install Setup](04-post-install.md)** — updates, repositories and the first-boot wizard
+- **[PikaOS Welcome App](../03-system-basics/04-pika-welcome.md)** — the built-in assistant for configuring your system
 
 ---
 
-## Phase 3: First Boot & Setup
+## Stuck During Installation?
 
-### Step 1: Complete First-Boot Wizard
-
-On first boot after installation, complete the setup wizard:
-
-1. Create user account
-2. Configure system settings
-3. Choose desktop environment preferences
-
----
-
-### Step 2: Run System Updates
-
-After initial setup, update your system to get latest packages:
-
-```bash
-pikman upgrade
-```
-
-> 💡 **Tip:** Install updates before using the system for best compatibility and security.
+- **[Common Troubleshooting Steps](../08-common-faults/01-common-troubleshooting-steps.md)** — boot failures, greeter and keyboard problems
+- **[Chroot from a Live ISO](../07-guides/06-chrooting-from-a-live-iso.md)** — repair a system that won't boot
 
 ---
 

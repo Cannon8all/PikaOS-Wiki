@@ -11,7 +11,6 @@
 - [Niri - Scrollable Tiling](#niri-scrollable-tiling)
 - [COSMIC - Modern Rust Desktop](#cosmic-modern-rust-desktop)
 - [Which Edition Should You Choose?](#which-edition-should-you-choose)
-- [Installation Notes](#installation-notes)
 - [Converting Between Editions](#converting-between-editions)
 - [Related Guides](#related-guides)
 
@@ -127,9 +126,19 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ---
 
+## Which Edition Should You Choose?
 
+If you're not sure, the short version:
 
-### GPU Requirements
+| If you... | Pick |
+|-----------|------|
+| Are new to Linux and want something that just works | GNOME (Standard) |
+| Are coming from Windows and like to tinker | KDE Plasma (Standard) |
+| Like the keyboard and want tiling without the setup work | Hyprland (Standard) |
+| Want something different and don't mind learning it | Niri (Standard) |
+| Want to try the new Rust desktop | COSMIC (Standard) |
+
+**Picking the right ISO variant:**
 
 > 💡 **Use the NVIDIA ISO** for RTX cards and GTX 1650 or newer GPUs. The pre-installed proprietary drivers ensure optimal performance out of the box.
 
@@ -137,15 +146,11 @@ For older NVIDIA GPUs or AMD/Intel systems, the Standard ISO includes open-sourc
 
 ---
 
-
-
 ## Converting Between Editions
 
-**Note:** Side-by-side installs are not officially supported by the PikaOS team. For the best experience, use the ISO that matches your preferred desktop environment from the start.
+Side-by-side installs are not officially supported. If you try an edition and it isn't for you, the supported way to change is a clean reinstall with the ISO for the edition you want.
 
-### Conversion Options
-
-> ⚠️ **Warning:** While manual conversion is technically possible, a clean installation ensures the best experience and avoids configuration conflicts.
+> ⚠️ **Warning:** Swapping desktop packages by hand is technically possible, but it's unsupported and tends to leave conflicting configuration behind. Back up your data and reinstall instead.
 
 ---
 
