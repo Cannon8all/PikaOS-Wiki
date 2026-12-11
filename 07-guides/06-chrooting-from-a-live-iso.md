@@ -44,6 +44,7 @@ Before beginning, ensure you have:
 **First, determine if your system uses LUKS encryption:**
 
 ```bash
+sudo lsblk -f
 ```
 
 Look for filesystem types:
@@ -61,6 +62,7 @@ Look for filesystem types:
 **Open a terminal in the live ISO environment and run:**
 
 ```bash
+sudo lsblk -f
 ```
 
 **Identify and write down these key partitions:**
@@ -80,6 +82,8 @@ Look for filesystem types:
 #### Option A: For Btrfs Filesystems (Default on PikaOS)
 
 ```bash
+sudo mkdir -p /mnt
+sudo mount -o subvol=@ /dev/nvme0n1p3 /mnt
 ```
 
 **Note:** The `-o subvol=@` flag is required for Btrfs root subvolumes.
@@ -89,6 +93,8 @@ Look for filesystem types:
 If you did not use Btrfs during installation, omit the subvolume parameter:
 
 ```bash
+sudo mkdir -p /mnt
+sudo mount /dev/nvme0n1p3 /mnt
 ```
 
 ### Step 3: Mount Virtual Filesystems
@@ -96,6 +102,10 @@ If you did not use Btrfs during installation, omit the subvolume parameter:
 **Bind essential host system directories to your mounted installation:**
 
 ```bash
+sudo mount --types proc /proc /mnt/proc
+sudo mount --rbind /sys /mnt/sys
+sudo mount --rbind /dev /mnt/dev
+sudo mount --rbind /run /mnt/run
 ```
 
 **Set propagation state to slave:**
@@ -103,6 +113,9 @@ If you did not use Btrfs during installation, omit the subvolume parameter:
 This prevents host environment lockups by making the mounts one-way:
 
 ```bash
+sudo mount --make-rslave /mnt/sys
+sudo mount --make-rslave /mnt/dev
+sudo mount --make-rslave /mnt/run
 ```
 
 ### Step 4: Configure Network Access
@@ -112,6 +125,7 @@ This prevents host environment lockups by making the mounts one-way:
 Required for `apt update`, downloading packages, and other network operations. The `-L` flag dereferences symlinks (common with systemd-resolved):
 
 ```bash
+sudo cp -L /etc/resolv.conf /mnt/etc/resolv.conf
 ```
 
 > 💡 **Tip:** If the above command produces no output or an empty file, try the fallback below instead.
@@ -121,6 +135,7 @@ Required for `apt update`, downloading packages, and other network operations. T
 **Execute the chroot command to enter your installed system as root user:**
 
 ```bash
+sudo chroot /mnt
 ```
 
 You are now operating within your installed PikaOS environment with full root privileges.
@@ -139,6 +154,9 @@ You are now operating within your installed PikaOS environment with full root pr
 **Once repairs are complete, exit the chroot environment carefully:**
 
 ```bash
+exit
+sudo umount -R /mnt
+sudo reboot
 ```
 
 > ⚠️ **Important:** Always run `umount -R` before rebooting to ensure all mounts are properly detached.
@@ -157,6 +175,7 @@ You are now operating within your installed PikaOS environment with full root pr
 ### Additional Steps Before Standard Recovery
 
 ```bash
+sudo cryptsetup luksOpen /dev/nvme0n1p3 pikaos-root
 ```
 
 After unlocking, proceed with **Step 2** of the standard guide, using `/dev/mapper/pika-root` instead of the raw device path.

@@ -43,6 +43,7 @@ Before proceeding, ensure your system meets these requirements:
 ### Step 1: Update System
 
 ```bash
+pikman update
 ```
 
 ### Step 2: Install Required Packages
@@ -50,6 +51,7 @@ Before proceeding, ensure your system meets these requirements:
 Install Snapper and related tools from the PikaOS repository:
 
 ```bash
+pikman install snapper snapper-gui
 ```
 
 ### Step 3: Configure Btrfs Snapshots
@@ -57,6 +59,7 @@ Install Snapper and related tools from the PikaOS repository:
 Create the default snapshot configuration for your root filesystem:
 
 ```bash
+sudo snapper create-config /
 ```
 
 ### Step 4: Set Up rEFInd Integration
@@ -64,6 +67,10 @@ Create the default snapshot configuration for your root filesystem:
 Enable automatic boot entry creation for snapshots:
 
 ```bash
+sudo mkdir -p /var/lib/refind-btrfs
+sudo chmod 755 /var/lib/refind-btrfs
+pikman install pika-refind-btrfs-hooks refind-btrfs
+sudo systemctl enable refind-btrfs --now
 ```
 
 ---

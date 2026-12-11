@@ -47,6 +47,7 @@ This occurs because disks are not properly configured in `/etc/fstab` (the syste
 Install the disk management tool from PikaOS repositories:
 
 ```bash
+pikman install gnome-disk-utility
 ```
 
 **Alternative installation methods:**

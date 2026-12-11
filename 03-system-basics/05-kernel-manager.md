@@ -49,6 +49,12 @@ This screen displays all available kernel packages that can be installed on Pika
 Each kernel version shows:
 
 ```text
+Version Label (e.g., PikaOS Linux Kernel 6.15.0)
+Version & Build Identifier (e.g., 6.15.0-10|pika8)
+Package Name (e.g., linux-image-6.15.0-pikaos)
+Status Indicator (✔)
+✔ installed → Currently running kernel (e.g., 6.15.0-rc5)
+✔ (without label) → Available for installation
 ```
 
 **Breakdown:**

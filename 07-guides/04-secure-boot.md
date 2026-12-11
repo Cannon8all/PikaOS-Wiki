@@ -55,6 +55,7 @@ Your PC trusts Microsoft's keys by default, so we use **shim** (a tiny bootloade
 Signed kernels, NVIDIA modules, and Secure Boot rEFInd come from the repository. **Update your system first:**
 
 ```bash
+pikman upgrade
 ```
 
 > 💡 **Tip:** If you updated to a new kernel, reboot before continuing.
@@ -64,6 +65,8 @@ Signed kernels, NVIDIA modules, and Secure Boot rEFInd come from the repository.
 ## Step 2: Install and Enable
 
 ```bash
+pikman install pika-secureboot
+sudo pika-secureboot enable
 ```
 
 This sets up **shim** and signed rEFInd alongside your current setup. Your config and theme remain unchanged.
@@ -103,6 +106,7 @@ Enter your firmware (UEFI/BIOS) settings:
 Check your Secure Boot status:
 
 ```bash
+mokutil --sb-state
 ```
 
 **Expected output:**
@@ -124,6 +128,7 @@ You don't have to do anything when updates come in. New kernels, rEFInd and shim
 NVIDIA modules that come with the PikaOS kernel are already signed. If you use DKMS modules instead, enroll your DKMS key as well:
 
 ```bash
+sudo pika-secureboot enable --dkms
 ```
 
 Then reboot and do step 3 again.
@@ -153,6 +158,8 @@ Just switch Secure Boot off in your firmware. PikaOS keeps booting exactly the s
 If the screen doesn't appear:
 
 ```bash
+sudo mokutil --revoke-import
+sudo pika-secureboot enable
 ```
 
 ### Security Violations
@@ -171,6 +178,7 @@ Search paths: `/boot/efi/EFI/refind` or `/boot/efi/EFI/BOOT`
 For custom ESP mount points:
 
 ```bash
+sudo PIKA_ESP=/path/to/esp pika-secureboot enable
 ```
 
 ### Still Booting Legacy rEFInd

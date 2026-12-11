@@ -44,6 +44,7 @@ Until a permanent upstream patch is applied, you can force KWin to use a softwar
 **1. Open Environment Configuration File**
 
 ```bash
+sudo nano /etc/environment
 ```
 
 **2. Add Cursor Override Setting**
@@ -51,6 +52,7 @@ Until a permanent upstream patch is applied, you can force KWin to use a softwar
 Add this line to the bottom of the file:
 
 ```ini
+KWIN_FORCE_SW_CURSOR=1
 ```
 
 **3. Save and Exit**

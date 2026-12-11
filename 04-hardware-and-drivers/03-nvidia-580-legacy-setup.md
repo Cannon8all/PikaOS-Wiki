@@ -85,6 +85,8 @@ After booting into your new PikaOS installation:
 **Connect to the internet and open a terminal**, then run the following commands:
 
 ```bash
+pikman upgrade
+pikman i pika-nvidia-driver kernel-pika-legacy
 ```
 
 > 🔑 **Password:** `pikaos` (default for initial setup)
@@ -102,6 +104,7 @@ After rebooting, verify that the correct driver is active:
 Run the following command in terminal:
 
 ```bash
+nvidia-smi
 ```
 
 > ℹ️ **Expected Output:** The output should display driver version `580.xx`. If you see a different version or an error message, the installation may not have completed successfully.

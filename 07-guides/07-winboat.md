@@ -80,6 +80,7 @@ During system startup, press the designated key to enter your motherboard's BIOS
 Install Podman and required dependencies from the PikaOS repository:
 
 ```bash
+pikman i podman podman-compose aardvark-dns
 ```
 
 **Components installed:**
@@ -96,6 +97,7 @@ FreeRDP provides the remote desktop functionality needed by Winboat. Choose one 
 ### Option A: Stable Version (Recommended) via Flatpak
 
 ```bash
+flatpak install com.freerdp.FreeRDP
 ```
 
 **Advantages:**
@@ -124,6 +126,7 @@ Download the latest `.deb` package from the official website:
 Navigate to your Downloads folder or run this command (adjust filename to match your download):
 
 ```bash
+pikman i ~/Downloads/winboat-0.9.2-amd64.deb
 ```
 
 > 💡 **Tip:** Replace `winboat-0.9.2-amd64.deb` with the actual version number you downloaded.

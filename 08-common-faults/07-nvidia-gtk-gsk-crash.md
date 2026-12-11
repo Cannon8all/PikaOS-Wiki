@@ -53,11 +53,13 @@ If upgrading doesn't resolve the issue, you can force GTK to use the OpenGL rend
 #### Step 1: Create Configuration Directory
 
 ```bash
+mkdir -p ~/.config/environment.d/
 ```
 
 #### Step 2: Create Environment Config File
 
 ```bash
+touch ~/.config/environment.d/gsk.conf
 ```
 
 #### Step 3: Add OpenGL Renderer Setting
@@ -65,6 +67,7 @@ If upgrading doesn't resolve the issue, you can force GTK to use the OpenGL rend
 Add this line to the configuration file:
 
 ```bash
+echo -e "GSK_RENDERER=opengl" | tee -a ~/.config/environment.d/gsk.conf
 ```
 
 #### Step 4: Log Out and Back In

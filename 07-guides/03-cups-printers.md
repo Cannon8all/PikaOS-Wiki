@@ -49,6 +49,7 @@ Use your system settings application to add printers through the graphical inter
 For advanced users or server environments, install all required components via terminal:
 
 ```bash
+pikman install cups cups-filters cups-pk-helper printer-driver-all
 ```
 
 **Components installed:**

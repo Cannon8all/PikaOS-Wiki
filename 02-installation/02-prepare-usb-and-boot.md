@@ -94,6 +94,8 @@
 **Open terminal and run:**
 
 ```bash
+cd ~/Downloads
+md5sum filename.iso
 ```
 
 *Expected output:*

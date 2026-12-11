@@ -34,6 +34,9 @@ You've added a 3rd-party repository for an application, but the installation fai
 Many 3rd-party applications provide automated setup scripts that attempt to detect your distribution:
 
 ```bash
+curl -1sLf
+'https://dl.cloudsmith.io/public/coolercontrol/coolercontrol/setup.deb.sh'
+| sudo -E bash
 ```
 
 **The Issue:** These scripts expect standard Debian codenames like sid or trixie, but on PikaOS they receive pika which is **not a valid Debian distribution name**. This causes repository setup to fail unless the 3rd-party repo has created a specific `Pika` branch (which is uncommon).
@@ -64,6 +67,9 @@ Add `distro` and `codename` parameters before bash:
 Run their install script with manually specified Debian parameters:
 
 ```bash
+curl -1sLf \
+'https://dl.cloudsmith.io/public/coolercontrol/coolercontrol/setup.deb.sh' \
+| sudo -E distro=debian codename=trixie bash
 ```
 
 Then follow the normal installation steps provided by CoolerControl.

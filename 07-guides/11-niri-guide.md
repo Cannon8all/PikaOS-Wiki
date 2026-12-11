@@ -108,6 +108,7 @@ Pikabar is designed to receive updates without requiring manual intervention. Ho
 If you don't already have a `~/.config/niri` folder, create one:
 
 ```
+mkdir ~/.config/niri
 ```
 
 > 💡 **Tip:** You'll find Niri's config.kdl here after installation. This is where all your customizations will be stored.
@@ -126,11 +127,13 @@ If you don't already have a `~/.config/niri` folder, create one:
 ##### Non-NVIDIA Users
 
 ```
+pikman update && pikman install pika-niri-desktop-minimal pika-niri-settings
 ```
 
 ##### NVIDIA Users
 
 ```
+pikman update && pikman install pika-niri-desktop-minimal pika-niri-settings-nvidia
 ```
 
 > ⚠️ **Warning:** Ensure you select the correct package variant for your GPU to avoid display issues.

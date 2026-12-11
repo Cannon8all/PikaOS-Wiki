@@ -43,6 +43,7 @@ Backup location: `~/.config/hypr`
 Install the `noctalia-shell` package in the terminal:
 
 ```bash
+pikman install noctalia
 ```
 
 ---
@@ -54,6 +55,16 @@ Install the `noctalia-shell` package in the terminal:
 Remove or comment out (`--`) the following lines:
 
 ```lua
+hl.exec_cmd("otter-wallpaper")
+hl.exec_cmd("otter-osd")
+hl.exec_cmd("otter-notifications")
+hl.exec_cmd("otter-polkit")
+hl.exec_cmd("otter-idle")
+hl.exec_cmd("otter-theme-gen")
+hl.exec_cmd("otter-weather --watch 900 --write-cache")
+hl.exec_cmd("otter-search")
+hl.exec_cmd("otter-clip daemon")
+hl.exec_cmd("otter-bar")
 ```
 
 > 💡 **Important Notes:**
@@ -68,6 +79,7 @@ Remove or comment out (`--`) the following lines:
 Add the following to your `~/.config/hypr/exec.lua`:
 
 ```lua
+hl.exec_cmd("noctalia")
 ```
 
 ---
@@ -83,6 +95,11 @@ Add the following to your `~/.config/hypr/exec.lua`:
 Remove or comment (`--`) the following keybinds:
 
 ```lua
+hl.bind(mainMod .. " + " .. "D", hl.dsp.exec_cmd("otter-launcher"), { description = "Application Launcher" })
+hl.bind(mainMod .. " + " .. "P", hl.dsp.exec_cmd("otter-screenshot"), { description = "Screenshot" })
+hl.bind(mainMod .. " + " .. "SHIFT + P", hl.dsp.exec_cmd("otter-rec"), { description = "Screen Recorder" })
+hl.bind(mainMod .. " + " .. "T", hl.dsp.exec_cmd("otter-transcribectl toggle"), { description = "Toggle Transcription" })
+hl.bind(mainMod .. " + " .. "tab", hl.dsp.exec_cmd("otter-overview"), { description = "Show Overview" })
 ```
 
 #### Step 2: Add Noctalia-Shell Variables
@@ -90,6 +107,8 @@ Remove or comment (`--`) the following keybinds:
 At the top of the config file, add:
 
 ```lua
+local mainMod = "SUPER"
+local ipc = "noctalia msg "
 ```
 
 #### Step 3: Add Noctalia-Shell Keybinds
@@ -97,6 +116,11 @@ At the top of the config file, add:
 Add the following keybinds:
 
 ```lua
+hl.bind(mainMod .. "+Space", hl.dsp.exec_cmd(ipc .. "panel-toggle launcher"))
+hl.bind(mainMod .. "+S", hl.dsp.exec_cmd(ipc .. "panel-toggle control-center"))
+hl.bind(mainMod .. "+comma", hl.dsp.exec_cmd(ipc .. "settings-toggle"))
+hl.bind("ALT + Tab", hl.dsp.exec_cmd(ipc .. "window-switcher"))
+hl.bind("PRINT", hl.dsp.exec_cmd("noctalia msg screenshot-region"))
 ```
 
 ### Audio Keybinds
@@ -105,10 +129,16 @@ Add the following keybinds:
 
 Old:
 ```lua
+hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd("otter-osd volume-up 5"), { locked = true, repeating = true, description = "Raise Volume" })
+hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd("otter-osd volume-down 5"), { locked = true, repeating = true, description = "Lower Volume" })
+hl.bind("XF86AudioMute", hl.dsp.exec_cmd("otter-osd volume-mute-toggle"), { locked = true, description = "Toggle Mute" })
 ```
 
 New:
 ```lua
+hl.bind("XF86AudioRaiseVolume", hl.dsp.exec_cmd(ipc .. "volume-up"))
+hl.bind("XF86AudioLowerVolume", hl.dsp.exec_cmd(ipc .. "volume-down"))
+hl.bind("XF86AudioMute", hl.dsp.exec_cmd(ipc .. "volume-mute"))
 ```
 
 ### Brightness Keybinds
@@ -117,10 +147,15 @@ New:
 
 Old:
 ```lua
+hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd("otter-osd brightness-up 5"), { locked = true, repeating = true, description = "Brightness Up" })
+hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd("otter-osd brightness-down 5"), { locked = true, repeating = true, description = "Brightness Down" })
+hl.bind("Caps_Lock", hl.dsp.exec_cmd("otter-osd caps-lock"), { locked = true, description = "Caps Lock OSD" })
 ```
 
 New:
 ```lua
+hl.bind("XF86MonBrightnessUp", hl.dsp.exec_cmd(ipc .. "brightness-up"))
+hl.bind("XF86MonBrightnessDown", hl.dsp.exec_cmd(ipc .. "brightness-down"))
 ```
 
 ---
@@ -134,6 +169,17 @@ New:
 Add blur to Noctalia-Shell's bar, panels, dock, and notifications:
 
 ```lua
+--Noctalia blur
+hl.layer_rule({
+name = "noctalia",
+match = {
+namespace = "^noctalia-(bar-.+|notification|dock|panel|attached-panel|osd|window-switcher)$",
+},
+no_anim = true,
+ignore_alpha = 0.5,
+blur = true,
+blur_popups = true,
+})
 ```
 
 ### Noctalia-Shell Settings Window Rule
@@ -141,6 +187,12 @@ Add blur to Noctalia-Shell's bar, panels, dock, and notifications:
 Configure the settings window appearance:
 
 ```lua
+-- Noctalia Settings
+hl.window_rule({
+match = { class = "dev.noctalia.Noctalia" },
+float = true,
+size = { 1080, 920 },
+})
 ```
 
 > 💡 **Additional Configuration:** Check out the official [Noctalia-Shell Wiki](https://docs.noctalia.dev/noctalia/compositor-settings/hyprland/) for additional window appearance and blur configuration options.

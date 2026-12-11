@@ -29,11 +29,13 @@ The easiest way to ensure this is to use Proton Bleeding Edge directly from the 
 In Steam launch options to override and update DLSS to DLSS 4 transformer model, latest ray reconstruction and the latest frame gen models prefix your game with nv_dlss_full.
 
 ```bash
+nv_dlss_full %command%
 ```
 
 If you are having trouble with the game not starting then it may not support the NGX updater, if that is the case prefix it with nv_dlss_override instead and manually copy the latest DLSS dlls from techpowerup into your game's bin directory.
 
 ```bash
+nv_dlss_override %command%
 ```
 
 ---
@@ -43,6 +45,7 @@ If you are having trouble with the game not starting then it may not support the
 You can verify it's working by checking the NVIDIA overlay. Look for "override" and preset **K** in the bottom corner. You can turn this on using nv_hud_on and then off using nv_hud_off (this is a per game/prefix toggle).
 
 ```bash
+nv_dlss_full nv_hud_on %command%
 ```
 
 It will then look something like this (check the bottom corner):
@@ -52,11 +55,13 @@ It will then look something like this (check the bottom corner):
 In Steam launch options to override and update DLSS to DLSS 4 transformer model, latest ray reconstruction and the latest frame gen models alongside 4x MFG prefix your game with nv_dlss_full_4x.
 
 ```bash
+nv_dlss_full_4x %command%
 ```
 
 If you are having trouble with the game not starting then it may not support the NGX updater, if that is the case prefix it with nv_dlss_override_4x instead and manually copy the latest DLSS dlls from techpowerup into your game's bin directory.
 
 ```bash
+nv_dlss_override_4x %command%
 ```
 
 You can use the same commands but 3x for 3x MFG.

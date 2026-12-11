@@ -78,6 +78,7 @@ Use these flags to install packages from different distributions:
 Install one or more native PikaOS packages:
 
 ```bash
+pikman install fish
 ```
 
 ### pikman remove — Remove Packages
@@ -85,6 +86,7 @@ Install one or more native PikaOS packages:
 Remove an installed package:
 
 ```bash
+pikman remove fish
 ```
 
 > ⚠️ **Warning:** Use `pikman purge` for a more thorough removal of an application and its dependencies.
@@ -94,6 +96,7 @@ Remove an installed package:
 Search for available packages:
 
 ```bash
+pikman search fish
 ```
 
 ### pikman show — Package Details
@@ -110,6 +113,7 @@ Display detailed information about a package:
 Upgrade all installed packages to their latest versions:
 
 ```bash
+pikman upgrade
 ```
 
 ---
@@ -119,6 +123,7 @@ Upgrade all installed packages to their latest versions:
 For system-wide updates, use:
 
 ```bash
+pikman update
 ```
 
 > 💡 **Best Practice:** Schedule regular updates to keep your system secure and up-to-date with the latest packages.
@@ -134,6 +139,7 @@ Pikman can be used to search for, install, and remove native applications found 
 To search for an application in the repository use the `search` command:
 
 ```bash
+pikman search fish
 ```
 
 **Installing:**
@@ -141,6 +147,7 @@ To search for an application in the repository use the `search` command:
 Once you have found the name of the application as it is listed in the repository, install it with the `install` command:
 
 ```bash
+pikman install fish
 ```
 
 > ✅ **Note:** Applications installed by Pikman in the CLI will automatically appear in your application launcher with no additional steps required.
@@ -150,6 +157,7 @@ Once you have found the name of the application as it is listed in the repositor
 To remove a package, use the `remove` command:
 
 ```bash
+pikman remove fish
 ```
 
 ---
@@ -163,6 +171,7 @@ Pikman allows you to install packages from other distributions using Global Opti
 Initialize the container you wish to install a package from:
 
 ```bash
+pikman --aur init
 ```
 
 Pikman will initialize a new container by downloading the appropriate files and setting them within the APX application.
@@ -174,6 +183,7 @@ Pikman will initialize a new container by downloading the appropriate files and 
 Ensure you use the exact package name that your container's distribution uses:
 
 ```bash
+pikman --aur install youtube-music
 ```
 
 > ⚠️ **Warning:** If the installation fails, verify the exact package name in your target distribution. An incorrect name will cause the installation to fail.
@@ -183,6 +193,7 @@ Ensure you use the exact package name that your container's distribution uses:
 Make container packages visible in your GUI application launcher:
 
 ```bash
+pikman --aur export youtube-music
 ```
 
 ### Removing from Application Launcher
@@ -190,6 +201,7 @@ Make container packages visible in your GUI application launcher:
 Remove a package from the launcher without uninstalling it:
 
 ```bash
+pikman --aur unexport youtube-music
 ```
 
 > ℹ️ **Info:** Unexporting only removes the launcher entry, not the installed application. Use `remove` to uninstall from your system.

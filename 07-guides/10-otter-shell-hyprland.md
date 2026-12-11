@@ -25,6 +25,7 @@
 Install the core shell.
 
 ```
+pikman i otter-shell
 ```
 
 ### Backup Configuration
@@ -77,11 +78,13 @@ The following keybinds can be used as an example.
 **Change**
 
 ```ini
+bind=$mainMod,d,exec,pikabar-launcher
 ```
 
 **Into**
 
 ```ini
+bind=$mainMod, d, exec, pkill otter-launcher || otter-launcher
 ```
 
 ### Logout
@@ -89,6 +92,7 @@ The following keybinds can be used as an example.
 **Add**
 
 ```ini
+bind=CTRL ALT, Delete, exec, pkill otter-logout || otter-logout
 ```
 
 ### Screenshot
@@ -102,6 +106,7 @@ This Keybind will use **PrtScn** and save screenshots to the clipboard
 **Add**
 
 ```ini
+bind = , Print, exec, otter-screenshot
 ```
 
 This keybind will use **Shift+PrtScn** and save screenshots to the Pictures folder
@@ -109,6 +114,7 @@ This keybind will use **Shift+PrtScn** and save screenshots to the Pictures fold
 **Add**
 
 ```ini
+bind = SHIFT, Print, exec, otter-screenshot --freeze --output ~/Pictures/screenshot.png
 ```
 
 ---
@@ -120,6 +126,8 @@ This keybind will use **Shift+PrtScn** and save screenshots to the Pictures fold
 **Add**
 
 ```ini
+bindl = , Caps_Lock, exec, otter-osd caps-lock
+bindl = , Num_Lock, exec, otter-osd num-lock
 ```
 
 ### Audio
@@ -127,6 +135,9 @@ This keybind will use **Shift+PrtScn** and save screenshots to the Pictures fold
 **Replace the current 3 XF86Audio keybinds**
 
 ```ini
+bindle = , XF86AudioRaiseVolume, exec, otter-osd volume-up 5
+bindle = , XF86AudioLowerVolume, exec, otter-osd volume-down 5
+bindl = , XF86AudioMute, exec, otter-osd volume-mute-toggle
 ```
 
 ### Brightness
@@ -134,6 +145,8 @@ This keybind will use **Shift+PrtScn** and save screenshots to the Pictures fold
 **Replace the current XF86MonBrightness keybinds**
 
 ```ini
+bindle = , XF86MonBrightnessUp, exec, brightnessctl set +5% && otter-osd brightness-up 5
+bindle = , XF86MonBrightnessDown, exec, brightnessctl set 5%- && otter-osd brightness-down 5
 ```
 
 > For laptops this could need additional parameters to make sure the correct backlight is controlled.

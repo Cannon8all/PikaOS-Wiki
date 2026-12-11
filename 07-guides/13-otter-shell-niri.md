@@ -30,6 +30,8 @@
 - Install wtype to handle toggling and ensure the On-Screen Display (OSD) functions correctly on Niri.
 
 ```
+pikman i otter-shell
+pikman i wtype
 ```
 
 ### Disable Hypridle Service
@@ -37,6 +39,9 @@
 To prevent conflicts with Otter-Shell's power management, you must stop, disable, and mask the Hypridle service.
 
 ```
+killall hypridle
+systemctl --user disable --now hypridle.service
+systemctl --user mask hypridle.service
 ```
 
 ### Backup Configuration
@@ -91,16 +96,19 @@ The following keybinds can be used as an example.
 > Adjust the Pikabar or noctalia app launcher with the new otter-launcher keybind
 
 ```kdl
+Mod+D { spawn "sh" "-c" "pkill otter-launcher || otter-launcher"; }
 ```
 
 ### `Otter-Logout`
 
 ```kdl
+Ctrl+Alt+Delete { spawn "otter-logout"; }
 ```
 
 ### `Otter-Lock`
 
 ```kdl
+Mod+Alt+L allow-when-locked=true { spawn "sh" "-c" "otter-lock"; }
 ```
 
 ---
@@ -112,26 +120,37 @@ Add the following keybinds to manage system indicators and media controls:
 ### CapsLock
 
 ```kdl
+Caps_Lock allow-when-locked=true { spawn "sh" "-c" "otter-osd caps-lock && wtype -k Caps_Lock"; }
 ```
 
 ### NumLock
 
 ```kdl
+Num_Lock allow-when-locked=true { spawn "sh" "-c" "otter-osd num-lock && wtype -k Num_Lock"; }
 ```
 
 ### Audio
 
 ```kdl
+XF86AudioRaiseVolume allow-when-locked=true { spawn "otter-osd" "volume-up" "5"; }
+XF86AudioLowerVolume allow-when-locked=true { spawn "otter-osd" "volume-down" "5"; }
+XF86AudioMute allow-when-locked=true { spawn "otter-osd" "volume-mute-toggle"; }
 ```
 
 ### Brightness
 
 ```kdl
+XF86MonBrightnessUp allow-when-locked=true { spawn "sh" "-c" "brightnessctl set +5% && otter-osd brightness-up"; }
+XF86MonBrightnessDown allow-when-locked=true { spawn "sh" "-c" "brightnessctl set 5%- && otter-osd brightness-down"; }
 ```
 
 ### Mediakeys
 
 ```kdl
+XF86AudioPlay allow-when-locked=true { spawn "playerctl" "play-pause"; }
+XF86AudioNext allow-when-locked=true { spawn "playerctl" "next"; }
+XF86AudioPrev allow-when-locked=true { spawn "playerctl" "previous"; }
+XF86AudioStop allow-when-locked=true { spawn "playerctl" "stop"; }
 ```
 
 ---
@@ -141,6 +160,10 @@ Add the following keybinds to manage system indicators and media controls:
 To ensure the wallpaper layer and overview blur render correctly, adjust the layer rule like this:
 
 ```kdl
+layer-rule {
+match namespace="^otter-wallpaper*"
+place-within-backdrop true
+}
 ```
 
 To enable the blur you must adjust the settings in the `Otter-Settings` application.

@@ -37,6 +37,7 @@ Your GPU may not be using the correct power profiles, causing it to remain in a 
 Open a terminal and run:
 
 ```bash
+pikman update && pikman install lact
 ```
 
 ### Step 2: Launch LACT
@@ -44,6 +45,7 @@ Open a terminal and run:
 You can start LACT from your app launcher, or run it via terminal:
 
 ```bash
+lact
 ```
 
 **Official Package Info:** [LACT on GitHub](https://github.com/ilya-zlobintsev/LACT)
