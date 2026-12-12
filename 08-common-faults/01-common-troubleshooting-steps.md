@@ -34,31 +34,6 @@ A collection of fixes for the most frequently reported PikaOS issues: failed upd
 
 ---
 
-## Quick Reference: Common Issues
-
-Stuck on a problem? Find your issue below and jump to the fix.
-
-| Issue | Solution |
-|---|---|
-| **Can't get to a terminal** | [Access Terminal via TTY](#access-terminal-via-tty) |
-| **Black screen on boot** | [Troubleshooting Black Screen Boot](#troubleshooting-black-screen-boot) |
-| **Bluescreen on boot** | [Bluescreen on Boot](#bluescreen-on-boot) |
-| **Greeter (login screen) won't start** | [Greeter Issues](#greeter-login-manager-issues) |
-| **Keyboard doesn't work at login** | [Keyboard Input Failure at Login Screen](#keyboard-input-failure-at-login-screen) |
-| **Keyboard layout wrong** | [Keyboard Layout Problems](#keyboard-layout-problems) |
-| **Older NVIDIA card (GTX 10 series and earlier)** | [Legacy NVIDIA Cards](#legacy-nvidia-cards-10-series-and-earlier) |
-| **AMD GPU KWin crashes (RX 7000/9000)** | [AMD GPU KWin Crashes](#amd-gpu-kwin-crashes-rx-70009000-series) |
-| **rEFInd missing after BIOS update** | [Reinstall rEFInd After a BIOS Update](#reinstall-refind-after-a-bios-update) |
-| **Graphics stack fails after supergfxctl mode change** | [Restore supergfxctl to Default](#restore-supergfxctl-to-default) |
-| **Blender title bars missing in GNOME** | [Blender Missing Title Bars](02-blender-title-bars.md) |
-| **Boot crash with booster + SCSI + LUKS** | [Booster and SCSI LUKS Crash](03-booster-scsi-luks-crash.md) |
-| **GTK3 themes don't stick** | [GTK3 Themes Don't Stick](04-gtk3-themes-dont-stick.md) |
-| **Stuttering or performance issues with LACT** | [LACT Stuttering Fix](06-lact-stuttering.md) |
-| **NVIDIA apps crash with GTK/GSK renderer** | [NVIDIA GTK GSK Crash](07-nvidia-gtk-gsk-crash.md) |
-| **Suspend/wake up problems** | [Suspend/Wake Up Fix](08-suspend-wake-fix.md) |
-
----
-
 ## Using PikaOS Paste for Logs
 
 When asking for help in the Discord, avoid pasting lengthy logs, terminal output, or command results directly into chat. This clutters the channel and makes issues harder to read and track.
