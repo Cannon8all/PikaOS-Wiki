@@ -8,8 +8,6 @@
   - [Root Cause](#root-cause)
 - [Solution: Specify Valid Codename Manually](#solution-specify-valid-codename-manually)
   - [Modified Command Format](#modified-command-format)
-- [Examples](#examples)
-  - [CoolerControl Installation](#coolercontrol-installation)
   - [General Pattern for Other Repositories](#general-pattern-for-other-repositories)
 - [Important Considerations](#important-considerations)
   - [Security & Compatibility](#security--compatibility)

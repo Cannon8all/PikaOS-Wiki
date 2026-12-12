@@ -6,7 +6,6 @@
 
 - [Critical Warning Before You Begin](#critical-warning-before-you-begin)
 - [Installation Overview](#installation-overview)
-  - [Installation Flow Chart](#installation-flow-chart)
 - [Selecting Automatic Partitioning](#selecting-automatic-partitioning)
   - [Initial Installation Screen](#initial-installation-screen)
 - [Selecting the Installation Disk](#selecting-the-installation-disk)
@@ -22,9 +21,7 @@
 - [Confirming Changes Before Installation](#confirming-changes-before-installation)
   - [Review Summary Screen](#review-summary-screen)
   - [Starting Installation](#starting-installation)
-- [Related Guides](#related-guides)
-- [Troubleshooting Installation Issues](#troubleshooting-installation-issues)
-  - [Common Problems & Solutions](#common-problems--solutions)
+- [After Installation: First Boot Setup](#after-installation-first-boot-setup)
 - [Quick Reference: Recommended Settings](#quick-reference-recommended-settings)
   - [For Most Users (Default Configuration)](#for-most-users-default-configuration)
   - [For Minimal Systems (<128GB Drive)](#for-minimal-systems-128gb-drive)
@@ -314,6 +311,38 @@ Once you've confirmed all details:
 
 ---
 
+## After Installation: First Boot Setup
+
+**Once the installation finishes, the system reboot automatically and land in the setup stage.** Complete the following steps to prepare your system for daily use.
+
+### Setup Steps
+
+- [ ] **Connect to the internet** — configure Wi-Fi or confirm the wired connection from the network menu. An internet connection is required for the remaining steps.
+- [ ] **Create your user account** — set your username and password when prompted. This is the account you will use for daily login and administrative tasks.
+- [ ] **Run system updates** — install the latest packages right away, either through the Welcome app or from the terminal:
+
+```bash
+pikman update
+```
+
+- [ ] **Install graphics drivers** — open **PikaOS Device Manager** to detect your GPU and install the recommended drivers. NVIDIA users can follow the [NVIDIA Drivers guide](../04-hardware-and-drivers/01-nvidia-drivers.md) for driver version options.
+- [ ] **Install multimedia codecs** — add full codec support for video and audio playback with the multimedia meta package:
+
+```bash
+pikman install pika-multimedia-meta
+```
+
+- [ ] **Install the PikaOS Gaming meta package** — install Steam, Lutris, Wine Staging, and the rest of the gaming suite in one step:
+
+```bash
+pikman install pika-gaming-meta
+```
+
+*Expected result:* A fully updated system with working graphics drivers, multimedia codecs, and the complete gaming stack, ready for daily use.
+
+> 💡 **Tip:** These steps overlap with the [Post-Install Setup guide](04-post-install.md), which covers the first-boot wizard, Welcome app, and recommended applications in more detail. See [Additions to Debian](../09-advanced-and-internals/04-additions.md) for a full list of meta packages.
+
+---
 
 ## Quick Reference: Recommended Settings
 

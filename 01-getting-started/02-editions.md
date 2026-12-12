@@ -10,7 +10,6 @@
 - [Hyprland - Polished Tiling](#hyprland---polished-tiling)
 - [Niri - Scrollable Tiling](#niri---scrollable-tiling)
 - [COSMIC - Modern Rust Desktop](#cosmic---modern-rust-desktop)
-- [Which Edition Should You Choose?](#which-edition-should-you-choose)
 - [Converting Between Editions](#converting-between-editions)
 - [Related Guides](#related-guides)
 
