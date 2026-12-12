@@ -306,7 +306,7 @@ Once you've confirmed all details:
 1. Click red **(Confirm & Install PikaOS)** button
 2. System begins partitioning and copying files
 3. Progress indicator shows installation status
-4. Estimated time remaining displayed (typically 15-30 minutes)
+4. Estimated time remaining displayed (typically 2-10 minutes)
 
 *Expected result:* Installation completes successfully with confirmation message.
 
