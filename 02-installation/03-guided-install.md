@@ -315,31 +315,6 @@ Once you've confirmed all details:
 ---
 
 
-## Related Guides
-
-* [**BIOS Checklist**](../01-getting-started/03-bios-checklist.md) — Configure BIOS settings before installation
-* [**Preparing USB and Booting**](02-prepare-usb-and-boot.md) — Write ISO to USB, verify checksum, boot the installer
-* [**Post-Install Setup**](04-post-install.md) — Essential initial configuration steps after installation completes
-* [**Dual Boot Windows**](05-dual-boot-windows.md) — Safe Windows coexistence configuration and setup
-* [**Secure Boot Setup**](../07-guides/04-secure-boot.md) — Enable Secure Boot for enhanced security (optional)
-
----
-
-## Troubleshooting Installation Issues
-
-### Common Problems & Solutions
-
-| Issue | Likely Cause | Solution |
-| :--- | :---: | :--- |
-| **Installation hangs at partitioning** | Disk incompatible with filesystem | Try EXT4 instead of XFS |
-| **No disk appears in selection** | SATA mode incorrect in BIOS | Change to AHCI, restart installer |
-| **Insufficient space error** | Drive too small or already partitioned | Use different drive or wipe existing partitions first |
-| **Bootloader installation fails** | MSI motherboard compatibility issue | Enable BOOTX64 Mode before proceeding |
-
-> 💡 **Tip:** If you encounter persistent issues, try the manual partitioning option for more control over the process.
-
----
-
 ## Quick Reference: Recommended Settings
 
 ### For Most Users (Default Configuration)
