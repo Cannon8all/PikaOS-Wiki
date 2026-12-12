@@ -11,7 +11,7 @@ New to PikaOS? Start with the [Introduction](01-getting-started/01-intro.md), th
 Download the edition and GPU variant that matches your hardware. Each edition comes in a **Standard** (open-source AMD/Intel drivers) and **NVIDIA** (proprietary drivers pre-configured) ISO. See the [Editions Guide](01-getting-started/02-editions.md) to choose.
 
 | Edition | Download Link | 
-|---------|--------------|------------|
+|---------|--------------|
 | **GNOME** | [Download](https://pika-os.com/#editions) | 
 | **KDE Plasma** | [Download](https://pika-os.com/#editions) 
 | **Hyprland** | [Download](https://pika-os.com/#editions) | 
