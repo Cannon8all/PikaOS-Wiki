@@ -71,12 +71,12 @@ Pikman follows a simple command structure: `pikman <command> [options] [argument
 
 Use these flags to install packages from different distributions:
 
-| Option            | Alias   | Description                                      | Default |
-|:----------------- |:-------:|:------------------------------------------------ |:-------:|
-| `--aur`           | —       | Install Arch packages (including from the AUR) | false   |
-| `--fedora, --dnf` | `--dnf` | Install Fedora packages                          | false   |
-| `--debian, --apt` | `--apt` | Install Debian packages                          | false   |
-| `--ubuntu`        | —       | Install Ubuntu packages                          | false   |
+| Option            | Alias   | Description                                      |
+|:----------------- |:-------:|:------------------------------------------------ |
+| `--aur`           | —       | Install Arch packages (including from the AUR) | 
+| `--fedora, --dnf` | `--dnf` | Install Fedora packages                          | 
+| `--debian, --apt` | `--apt` | Install Debian packages                          | 
+| `--ubuntu`        | —       | Install Ubuntu packages                          | 
 
 **Example:**
 
