@@ -49,15 +49,6 @@
 
 The guided installer provides an intuitive interface for automatic partitioning, suitable for most users while offering advanced options for customization.
 
-### Installation Flow Chart
-
-```
-Start → Select Disk → Advanced Options → Review Changes → Install → Reboot
-  ↓              ↓             ↓               ↓            ↓         ↓
-USB Boot   Choose Target    Configure       Confirm All  Begin      First Boot
-                      Partitioning     Settings        Setup
-```
-
 ---
 
 ## Selecting Automatic Partitioning
