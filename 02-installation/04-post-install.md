@@ -132,17 +132,7 @@ The Welcome wizard may instruct you to reboot in these scenarios:
 | **System configuration modified** | Core settings changes take effect |
 | **Welcome wizard complete** | Final setup steps require fresh session |
 
-### How to Reboot Properly
-
-1. **Save all open work** before rebooting
-2. Close all applications (or use Welcome app's "Reboot" button)
-3. Click **"Reboot Now"** when prompted by the wizard
-4. System shuts down cleanly and restarts
-
-> 💡 **Tip:** After reboot, you should see a fully configured PikaOS desktop ready for regular use.
-
 ---
-
 
 ## What's Next: Exploring PikaOS
 
