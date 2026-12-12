@@ -10,13 +10,13 @@ New to PikaOS? Start with the [Introduction](01-getting-started/01-intro.md), th
 
 Download the edition and GPU variant that matches your hardware. Each edition comes in a **Standard** (open-source AMD/Intel drivers) and **NVIDIA** (proprietary drivers pre-configured) ISO. See the [Editions Guide](01-getting-started/02-editions.md) to choose.
 
-| Edition | Standard ISO | NVIDIA ISO |
+| Edition | Download Link | 
 |---------|--------------|------------|
-| **GNOME** | [Download](https://pika-os.com/#editions) | [Download](https://pika-os.com/#editions) |
-| **KDE Plasma** | [Download](https://pika-os.com/#editions) | [Download](https://pika-os.com/#editions) |
-| **Hyprland** | [Download](https://pika-os.com/#editions) | [Download](https://pika-os.com/#editions) |
-| **Niri** | [Download](https://pika-os.com/#editions) | [Download](https://pika-os.com/#editions) |
-| **COSMIC** | [Download](https://pika-os.com/#editions) | [Download](https://pika-os.com/#editions) |
+| **GNOME** | [Download](https://pika-os.com/#editions) | 
+| **KDE Plasma** | [Download](https://pika-os.com/#editions) 
+| **Hyprland** | [Download](https://pika-os.com/#editions) | 
+| **Niri** | [Download](https://pika-os.com/#editions) | 
+| **COSMIC** | [Download](https://pika-os.com/#editions) | 
 
 Older NVIDIA GPU (GTX 10 / 900 / 750 Ti)? See the [NVIDIA 580 Legacy Driver Setup](04-hardware-and-drivers/03-nvidia-580-legacy-setup.md) for the special driver package.
 
