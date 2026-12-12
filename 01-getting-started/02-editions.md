@@ -126,26 +126,6 @@ The desktop environment determines your graphical interface and workflow style. 
 
 ---
 
-## Which Edition Should You Choose?
-
-If you're not sure, the short version:
-
-| If you... | Pick |
-|-----------|------|
-| Are new to Linux and want something that just works | GNOME (Standard) |
-| Are coming from Windows and like to tinker | KDE Plasma (Standard) |
-| Like the keyboard and want tiling without the setup work | Hyprland (Standard) |
-| Want something different and don't mind learning it | Niri (Standard) |
-| Want to try the new Rust desktop | COSMIC (Standard) |
-
-**Picking the right ISO variant:**
-
-> 💡 **Use the NVIDIA ISO** for RTX cards and GTX 1650 or newer GPUs. The pre-installed proprietary drivers ensure optimal performance out of the box.
-
-For older NVIDIA GPUs or AMD/Intel systems, the Standard ISO includes open-source drivers that work perfectly well.
-
----
-
 ## Converting Between Editions
 
 Side-by-side installs are not officially supported. If you try an edition and it isn't for you, the supported way to change is a clean reinstall with the ISO for the edition you want.
