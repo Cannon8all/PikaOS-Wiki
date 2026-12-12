@@ -165,49 +165,6 @@ After completing initial setup, explore these topics in order:
 
 ---
 
-## Troubleshooting First Boot Issues
-
-### Issue: Welcome app doesn't appear automatically
-
-**Possible causes and solutions:**
-
-| Cause | Solution |
-| :--- | :--- |
-| **System didn't complete setup** | Reboot system manually, try again |
-| **Desktop environment issue** | Launch from menu or terminal (`pika-welcome`) |
-| **Configuration corrupted** | Run `sudo pikman reinstall pika-welcome` |
-
-> 💡 **Tip:** You can always access the Welcome app later through the application menu under "System" or by running `pika-welcome` in terminal.
-
----
-
-### Issue: System updates fail or hang
-
-**Common causes and fixes:**
-
-1. **Network connectivity issue** — Check internet connection
-2. **Repository mirror slow** — Switch to different mirror via Welcome app
-3. **Package conflict** — Run `pikman upgrade --skip-conflicts` (advanced)
-4. **Disk space insufficient** — Free up space or remove unused packages
-
-> ⚠️ **Warning:** Don't interrupt an update once it starts. Interrupted updates can corrupt system state and require repair.
-
----
-
-### Issue: Graphics display issues after reboot
-
-**Quick fixes for common problems:**
-
-| Symptom | Solution |
-| :--- | :--- |
-| **Low resolution** | Install proprietary drivers via Welcome app or pikman |
-| **Black screen on boot** | Add nomodeset to kernel parameters temporarily |
-| **Flickering display** | Update graphics drivers, check cable connections |
-| **Wrong refresh rate** | Adjust settings in desktop environment display panel |
-
-> 💡 **Tip:** For NVIDIA users, ensure you installed the correct ISO (NVIDIA edition vs Standard) for your GPU model.
-
----
 
 ## Related Guides
 
