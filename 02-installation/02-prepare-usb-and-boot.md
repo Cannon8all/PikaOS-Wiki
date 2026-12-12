@@ -223,60 +223,7 @@ dd: writing to '/dev/sdb': Broken pipe
 
 ---
 
-### Troubleshooting Common Issues
 
-#### Issue: "Device is busy" error with dd or Disks
-
-**Cause:** USB partition is mounted and in use
-
-**Solution:** Unmount the USB drive first
-
-```bash
-sudo umount /dev/sdX1
-```
-
-Replace `sdX1` with your actual partition (check with `lsblk`).
-
----
-
-#### Issue: Balena Etcher fails validation
-
-**Cause:** ISO may be corrupted or Ventoy-formatted drive detected
-
-**Solution:** 
-
-1. Re-download ISO from official source
-2. Verify MD5 checksum first
-3. Try different USB port or drive
-
----
-
-#### Issue: USB not detected after writing
-
-**Possible causes:**
-
-- Wrong USB port (try different one, prefer USB 2.0)
-- Drive too slow for write speed
-- ISO was corrupted during download
-
-**Solution:** Verify MD5 checksum, try slower write speed or different tool (Ventoy often works where others fail).
-
----
-
-#### Issue: "No bootable device found" after writing
-
-**Cause:** BIOS/UEFI settings incorrect or USB not properly written
-
-**Solutions:**
-
-1. Ensure Secure Boot is disabled in firmware
-2. Check boot order prioritizes USB
-3. Try UEFI vs Legacy mode (or vice versa)
-4. Re-write using different method
-
-> 💡 **Tip:** MSI motherboards may require enabling BOOTX64 Mode (MSI Compatibility Mode) in UEFI settings.
-
----
 
 ### After Writing: Verify Bootability
 
