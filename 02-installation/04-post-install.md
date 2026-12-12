@@ -56,7 +56,7 @@ When installation completes and system prompts reboot:
 
 **Expected flow after pressing Enter:**
 1. System loads PikaOS desktop environment
-2. **First boot wizard appears automatically** — titled "Pika Hub" or "Welcome to PikaOS"
+2. **First boot wizard appears automatically** — titled "Welcome to PikaOS"
 3. Click **"Let's Start"** button to begin setup steps
 4. Follow guided configuration process
 5. System may prompt for final reboot when complete
@@ -104,38 +104,7 @@ pikman upgrade
 
 ---
 
-### Priority 2: Verify Installation Integrity
-
-**Check that core components are working properly:**
-
-| Component | Verification Command | Expected Result |
-| :--- | :---: | :--- |
-| **Desktop Environment** | `echo $XDG_CURRENT_DESKTOP` | GNOME, KDE, HYPRLAND, etc. |
-| **Package Manager** | `pikman --version` | Version number displayed |
-| **Internet Connection** | `ping -c 3 archlinux.org` | Successful ping responses |
-| **Graphics Drivers** | nvidia-smi (NVIDIA) or glxinfo | Driver info displayed |
-
-> 💡 **Tip:** If any verification fails, check our [Common Troubleshooting Guide](../08-common-faults/01-common-troubleshooting-steps.md) for specific solutions.
-
----
-
-### Priority 3: Configure Repositories
-
-**Select appropriate software sources via Welcome app or terminal:**
-
-```bash
-# View available repository options
-pikman repo list
-
-# Enable additional repositories (if needed)
-sudo pikman repo enable extra
-```
-
-> 💡 **Tip:** Most users should keep default repository settings. Additional repositories are only needed for specific hardware or software requirements.
-
----
-
-### Priority 4: Install Recommended Applications
+### Priority 2: Install Recommended Applications
 
 **Use the Welcome app to install common applications:**
 
@@ -174,23 +143,6 @@ The Welcome wizard may instruct you to reboot in these scenarios:
 
 ---
 
-## Post-Installation Status Checklist
-
-### Before You Start Using Your System
-
-Verify these items are complete:
-
-| Task | Status | Notes |
-| :--- | :---: | :--- |
-| **System updated** | ☐ | `pikman upgrade` completed successfully |
-| **Welcome app configured** | ☐ | All recommended setup steps finished |
-| **Essential apps installed** | ☐ | Productivity, media, and utility software added |
-| **Desktop personalized** | ☐ | Wallpaper, themes, and settings adjusted |
-| **Backup configured** | ☐ | Timeshift or similar tool set up (optional) |
-
-> 💡 **Tip:** Don't rush through these steps. A properly configured system from the start saves time and prevents issues later.
-
----
 
 ## What's Next: Exploring PikaOS
 
