@@ -34,7 +34,7 @@ A collection of fixes for the most frequently reported PikaOS issues: failed upd
 
 ---
 
-## Using PikaOS Paste for Logs
+# Using PikaOS Paste for Logs
 
 When asking for help in the Discord, avoid pasting lengthy logs, terminal output, or command results directly into chat. This clutters the channel and makes issues harder to read and track.
 
@@ -60,7 +60,7 @@ When asking for help in the Discord, avoid pasting lengthy logs, terminal output
 
 ---
 
-## Access Terminal via TTY
+# Access Terminal via TTY
 
 **Linux provides virtual terminals (TTYs) separate from your graphical login screen.**
 
@@ -74,7 +74,7 @@ You can now troubleshoot from the terminal.
 
 ---
 
-## Troubleshooting Black Screen Boot
+# Troubleshooting Black Screen Boot
 
 **Use this method when you can't get a graphical session and can't drop into a TTY.**
 
@@ -103,7 +103,7 @@ If neither option works, you can still reach your installed system by chrooting 
 
 ---
 
-## Legacy NVIDIA Cards (10 Series and Earlier)
+# Legacy NVIDIA Cards (10 Series and Earlier)
 
 **If you have bluescreen or greeter issues with older NVIDIA cards:**
 
@@ -126,7 +126,7 @@ After logging back in, you can remove the faulty or unsupported kernel using the
 
 ---
 
-## Greeter (Login Manager) Issues
+# Greeter (Login Manager) Issues
 
 **If your greeter fails to start or behaves incorrectly:**
 
@@ -140,7 +140,7 @@ Replace `otter-greeter` with the package name of whichever greeter/display manag
 
 ---
 
-## Keyboard Layout Problems
+# Keyboard Layout Problems
 
 **To reconfigure your keyboard layout system-wide:**
 
@@ -154,7 +154,7 @@ pikman upgrade
 
 ---
 
-## Keyboard Input Failure at Login Screen
+# Keyboard Input Failure at Login Screen
 
 **If your keyboard input isn't recognized specifically in `otter-greeter` (but works elsewhere):
 
@@ -186,7 +186,7 @@ Replace gb with your required keyboard layout code (e.g., us, de, fr).
 
 ---
 
-## AMD GPU KWin Crashes (RX 7000/9000 Series)
+# AMD GPU KWin Crashes (RX 7000/9000 Series)
 
 On some newer AMD graphics cards (such as Radeon RX 9070), KWin (Wayland) can repeatedly crash or fail to initialize, often accompanied by `Unsupported screen format RA24` errors in logs.
 
@@ -196,7 +196,7 @@ A temporary workaround (forcing a software cursor) is available until an upstrea
 
 ---
 
-## Bluescreen on Boot
+# Bluescreen on Boot
 
 **If you get stuck at a bluescreen:**
 
@@ -207,7 +207,7 @@ If that fails, follow [Troubleshooting Black Screen Boot](#troubleshooting-black
 
 ---
 
-## Reinstall rEFInd After a BIOS Update
+# Reinstall rEFInd After a BIOS Update
 
 BIOS updates can sometimes clear the NVRAM entries, which removes rEFInd from the boot menu. To reinstall it, run:
 
@@ -219,7 +219,7 @@ sudo refind-install
 
 ---
 
-## Restore supergfxctl to Default
+# Restore supergfxctl to Default
 
 If `supergfxctl` was set to a mode your GPU does not support, the graphics stack may fail to start correctly. Restore it to the default hybrid mode:
 
