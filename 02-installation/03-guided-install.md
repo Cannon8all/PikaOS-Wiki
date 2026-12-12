@@ -320,7 +320,7 @@ Once you've confirmed all details:
 - [ ] **Connect to the internet** — configure Wi-Fi or confirm the wired connection from the network menu. An internet connection is required for the remaining steps.
 - [ ] **Create your user account** — set your username and password when prompted. This is the account you will use for daily login and administrative tasks.
 - [ ] **Run system updates** — install the latest packages right away, either through the Welcome app or from the terminal.
-- [ ] **Install graphics drivers** - install the recommended drivers. Users with legacy cards can follow the NVIDIA users can follow the [NVIDIA Drivers guide](../03-nvidia-580-legacy-setup.md) 
+- [ ] **Install graphics drivers** - install the recommended drivers. Users with legacy cards can follow the [NVIDIA legacy drivers guide](../03-nvidia-580-legacy-setup.md) 
 
 - [ ] **Install multimedia codecs** — add full codec support for video and audio playback with the multimedia meta package.
 
