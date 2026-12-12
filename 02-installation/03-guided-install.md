@@ -319,24 +319,14 @@ Once you've confirmed all details:
 
 - [ ] **Connect to the internet** — configure Wi-Fi or confirm the wired connection from the network menu. An internet connection is required for the remaining steps.
 - [ ] **Create your user account** — set your username and password when prompted. This is the account you will use for daily login and administrative tasks.
-- [ ] **Run system updates** — install the latest packages right away, either through the Welcome app or from the terminal:
+- [ ] **Run system updates** — install the latest packages right away, either through the Welcome app or from the terminal.
+- [ ] **Install graphics drivers** - install the recommended drivers. Users with legacy cards can follow the NVIDIA users can follow the [NVIDIA Drivers guide](../03-nvidia-580-legacy-setup.md) 
 
-```bash
-pikman update
-```
+- [ ] **Install multimedia codecs** — add full codec support for video and audio playback with the multimedia meta package.
 
-- [ ] **Install graphics drivers** — open **PikaOS Device Manager** to detect your GPU and install the recommended drivers. NVIDIA users can follow the [NVIDIA Drivers guide](../04-hardware-and-drivers/01-nvidia-drivers.md) for driver version options.
-- [ ] **Install multimedia codecs** — add full codec support for video and audio playback with the multimedia meta package:
 
-```bash
-pikman install pika-multimedia-meta
-```
+- [ ] **Install the PikaOS Gaming meta package** — install Steam, Lutris, Wine Staging, and the rest of the gaming suite in one step
 
-- [ ] **Install the PikaOS Gaming meta package** — install Steam, Lutris, Wine Staging, and the rest of the gaming suite in one step:
-
-```bash
-pikman install pika-gaming-meta
-```
 
 *Expected result:* A fully updated system with working graphics drivers, multimedia codecs, and the complete gaming stack, ready for daily use.
 
@@ -352,26 +342,5 @@ pikman install pika-gaming-meta
 - **Swap:** None/Zram (default)
 - **Bootloader:** Show Selection
 
-**Why these defaults work well:**
-- Automatic snapshots for system recovery
-- Clean separation of user and user data
-- No SSD wear from traditional swap
-- Easy OS switching at startup (dual-boot friendly)
-
-### For Minimal Systems (<128GB Drive)
-- **Filesystem:** EXT4 or BTRFS with compression
-- **Home Separation:** No (single partition)
-- **Swap:** None/Zram
-- **Bootloader:** Skip Selection and Boot Automatically
-
-**Rationale:** Maximizes available space for applications and user data.
-
-### For Power Users & Workstations
-- **Filesystem:** XFS (default) or BTRFS with compression enabled
-- **Home Separation:** Yes, via Partition (for easy backup)
-- **Swap:** Custom size based on workload (4-16GB)
-- **Bootloader:** Show Selection with 10-second timeout
-
-**Rationale:** Maximum flexibility and control for advanced workflows.
 
 
