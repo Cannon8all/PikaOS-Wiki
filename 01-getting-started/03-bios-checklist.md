@@ -169,10 +169,6 @@ Proper BIOS configuration is critical for successful Linux installation:
 
 **Solution:** Re-check SATA mode (must be AHCI). Some systems need nomodeset kernel parameter added to boot options. See [Installation Troubleshooting](../02-installation/02-prepare-usb-and-boot.md) for more details.
 
-### Issue: Black Screen After Boot?
-
-**Solution:** Try adding nomodeset to kernel parameters during boot. This disables GPU driver initialization until after installation completes.
-
 ---
 
 ## Manufacturer-Specific Quick Reference
