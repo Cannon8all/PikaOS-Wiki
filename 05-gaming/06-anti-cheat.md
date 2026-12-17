@@ -20,7 +20,7 @@
 
 ---
 
-Easy Anti-Cheat for Linux v2 is Epic's updated anti-cheat. It went live on December 2, 2026, bringing the Windows version of Fortnite to Linux through Proton in beta, and more games are expected to follow.
+Easy Anti-Cheat for Linux v2 is Epic's updated anti-cheat, bringing the Windows version of Fortnite to Linux through Proton in beta, and more games are expected to follow.
 
 Unlike the usual image of anti-cheat on Linux, EAC v2 doesn't load a kernel module of its own. It rides on security features that are already in the mainline kernel, plus Epic's own eBPF logic and an anti-cheat service that only runs while the game is running. What it does check is how your PC booted, and it only lets a protected game start if the boot passes.
 
