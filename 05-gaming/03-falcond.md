@@ -240,4 +240,4 @@ This means you can focus on gaming while falcond handles all the technical optim
 ## Related Guides
 
 * [**Gaming on PikaOS**](01-gaming-on-pikaos.md) — Gaming performance optimization overview
-* [**Falcon Gamemode**](03-falcon-gamemode.md) — Alternative gaming performance profile
+* [**Falcon Gamemode**](04-falcon-gamemode.md) — Alternative gaming performance profile

@@ -142,7 +142,7 @@ After completing initial setup, explore these topics in order:
 
 3. **Gaming Setup** (If Applicable)
    * [**Gaming on PikaOS**](../05-gaming/01-gaming-on-pikaos.md) — Complete gaming configuration guide
-   * [**Falcond**](../05-gaming/02-falcond.md) — Choose the right Proton version for games
+   * [**Falcond**](../05-gaming/03-falcond.md) — Choose the right Proton version for games
 
 ---
 

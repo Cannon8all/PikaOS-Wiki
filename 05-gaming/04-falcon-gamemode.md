@@ -134,4 +134,4 @@ Falcon is written in the [Zig](https://ziglang.org/) programming language and th
 ## Related Guides
 
 * [**Gaming on PikaOS**](01-gaming-on-pikaos.md) — Gaming performance optimization overview
-* [**falcond Daemon**](02-falcond.md) — Advanced gaming performance daemon
+* [**falcond Daemon**](03-falcond.md) — Advanced gaming performance daemon

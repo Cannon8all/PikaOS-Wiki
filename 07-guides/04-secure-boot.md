@@ -38,7 +38,7 @@ There are three ways to set it up. Pick whichever suits you:
 
 All three end the same way: you enroll the PikaOS key once in the blue MOK Manager screen, then turn Secure Boot on in your firmware.
 
-> 💡 **Tip:** Playing games with Easy Anti-Cheat? You'll also need a TPM 2.0 and the anti-cheat boot option. See [Anti-Cheat (EAC v2)](../05-gaming/06-anti-cheat.md).
+> 💡 **Tip:** Playing games with Easy Anti-Cheat? You'll also need a TPM 2.0 and the anti-cheat boot option. See [Anti-Cheat (EAC v2)](../05-gaming/02-anti-cheat.md).
 
 ---
 
@@ -227,6 +227,6 @@ The PikaOS entry should point to `\EFI\refind\refind_x64.efi` or `\EFI\BOOT\BOOT
 
 ## Related Guides
 
-* [**Anti-Cheat (EAC v2)**](../05-gaming/06-anti-cheat.md) — Play Fortnite and other EAC games
+* [**Anti-Cheat (EAC v2)**](../05-gaming/02-anti-cheat.md) — Play Fortnite and other EAC games
 * [**Post-Install Setup**](../02-installation/04-post-install.md) — Initial system configuration guide
 * [**Dual Boot Windows**](../02-installation/05-dual-boot-windows.md) — Install PikaOS alongside Windows
