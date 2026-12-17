@@ -69,11 +69,11 @@ Read in order: overview → prepare USB → install → post-install.
 | Document | Description |
 |----------|-------------|
 | [Gaming on PikaOS](05-gaming/01-gaming-on-pikaos.md) | Complete gaming overview: Proton versions, launch commands, Gamescope |
+| [Anti-Cheat (EAC v2)](05-gaming/06-anti-cheat.md) | Play Fortnite and other EAC games |
 | [falcond](05-gaming/02-falcond.md) | Automatic game optimization daemon with per-game profiles |
 | [Falcon Gamemode](05-gaming/03-falcon-gamemode.md) | Manual performance optimization utility |
 | [NVIDIA DLSS Switcher](05-gaming/04-nvidia-dlss-switcher.md) | Update and toggle DLSS versions per game |
 | [AMD FSR4 Switcher](05-gaming/05-amd-fsr4-switcher.md) | Enable FSR4 upscaling on AMD GPUs |
-| [Anti-Cheat (EAC v2)](05-gaming/06-anti-cheat.md) | Play Fortnite and other EAC games |
 
 ### Customization
 
